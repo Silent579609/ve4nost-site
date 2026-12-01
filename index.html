@@ -1,0 +1,3267 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Ve4Nost — Тату и пирсинг • Екатеринбург. Колокольная ул., 31а, 4 этаж">
+<meta name="theme-color" content="#060b0d">
+<meta property="og:title" content="Ve4Nost — Тату и пирсинг студия в Екатеринбурге">
+<meta name="twitter:title" content="Ve4Nost — Тату и пирсинг студия в Екатеринбурге">
+<script defer src="supabase-config.js"></script>
+<script defer src="supabase-client.js"></script>
+<link rel="manifest" href="manifest.json?v=mx3d5sw8">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=mx3d5sw8">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon.png?v=mx3d5sw8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ve4Nost">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preload" href="fonts/Manrope-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Unbounded-600-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Manrope-400-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Manrope-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/Manrope-400-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/Manrope-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/Manrope-400-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/Manrope-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Marck Script';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/MarckScript-400-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Marck Script';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/MarckScript-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/Unbounded-600-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/Unbounded-600-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(fonts/Unbounded-600-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(fonts/Unbounded-600-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<title>Ve4Nost — Тату и пирсинг студия в Екатеринбурге</title>
+<style>
+/* Layout: one phone-width app column, dark studio world, one hot accent taken from the client's brand */
+:root {
+  --bg: #0b0a0a;
+  --surface: #151313;
+  --surface-2: #1e1b1a;
+  --line: #2c2726;
+  --fg: #f2ede9;
+  --muted: #9b928d;
+  --accent: #e3262e;
+  --accent-ink: #ffffff;
+  --ok: #3fbf7f;
+  --f-display: 'Unbounded', 'Arial Black', system-ui, sans-serif;
+  --f-body: 'Manrope', 'Segoe UI', system-ui, sans-serif;
+  --f-script: 'Marck Script', 'Segoe Script', cursive;
+  --chamfer: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
+  color-scheme: dark;
+}
+[data-accent="orange"] { --accent: #ff6a13; --accent-ink: #120a05; }
+[data-accent="gold"]   { --accent: #d6a54f; --accent-ink: #140f06; }
+[data-accent="mono"]   { --accent: #ece7e2; --accent-ink: #0b0a0a; }
+[data-accent="teal"]   { --accent: #2cc5c3; --accent-ink: #061413; }
+:root[data-palette="deep-teal"] {
+  --bg: #060b0d;
+  --surface: #10191c;
+  --surface-2: #152226;
+  --line: #283d42;
+  --fg: #eef6f6;
+  --muted: #a7babb;
+  --page-glow: radial-gradient(ellipse at 0% 0%, #10353b, transparent 56%),
+    radial-gradient(ellipse at 100% 86%, #0b272d, transparent 58%);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  background-image: var(--page-glow, radial-gradient(circle at 50% -10%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 55%));
+  background-attachment: fixed;
+  color: var(--fg);
+  font-family: var(--f-body);
+  font-size: 15px;
+  line-height: 1.55;
+}
+body.locked { overflow: hidden; }
+[hidden] { display: none !important; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+img { max-width: 100%; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+/* убираем серую вспышку-прямоугольник при нажатии на телефоне */
+* { -webkit-tap-highlight-color: transparent; }
+:focus:not(:focus-visible) { outline: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.container { max-width: 520px; margin-inline: auto; }
+.app {
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 calc(96px + env(safe-area-inset-bottom, 0px));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 56px;
+}
+
+/* top bar */
+.top {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding-block: 12px;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px);
+  margin-inline: -16px; padding-inline: 16px;
+  margin-bottom: -40px;
+  border-bottom: 1px solid var(--line);
+}
+@supports (width: 100cqw) {
+  #root.full-width-header { container-type: inline-size; }
+  .full-width-header .top {
+    background: transparent;
+    backdrop-filter: none;
+    border-bottom-color: transparent;
+  }
+  .full-width-header .top::before {
+    content: "";
+    position: absolute;
+    inset: 0 calc(50% - 50cqw) -1px;
+    z-index: -1;
+    pointer-events: none;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+}
+.brand { display: flex; align-items: center; gap: 10px; min-width: 0; text-decoration: none; }
+.mark {
+  width: 38px; height: 38px; flex: none; display: grid; place-items: center; overflow: hidden;
+  background: var(--accent); color: var(--accent-ink);
+  font-family: var(--f-display); font-weight: 800; font-size: 12px; letter-spacing: .04em;
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+.mark img { width: 100%; height: 100%; object-fit: cover; }
+.brand b { font-family: var(--f-display); font-weight: 600; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.accent-4 { color: var(--accent); }
+.socials { display: flex; gap: 6px; flex: none; }
+.soc {
+  width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid var(--line);
+  color: var(--fg); text-decoration: none; transition: border-color .15s, background .15s;
+}
+.soc:hover { border-color: var(--fg); }
+.soc svg { width: 17px; height: 17px; }
+
+/* hero */
+.hero { display: grid; gap: 22px; padding-top: 8px; }
+.hero-copy { display: contents; }
+.hero-art {
+  position: relative; aspect-ratio: var(--ar, 4 / 5); max-width: 100%; overflow: hidden;
+  background:
+    radial-gradient(circle at 70% 30%, color-mix(in srgb, var(--accent) 38%, transparent), transparent 60%),
+    linear-gradient(160deg, #1d1918, #0d0b0b 70%);
+  clip-path: var(--chamfer);
+}
+.hero-art img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(.2) contrast(1.05); }
+.hero.banner .hero-art img { filter: none; }
+.hero-art .glyph { position: absolute; inset: 12% 14% 22%; color: color-mix(in srgb, var(--fg) 55%, transparent); }
+.hero-art .ph { position: absolute; left: 16px; bottom: 14px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.hero-art .sig { position: absolute; right: 16px; bottom: 8px; font-family: var(--f-script); font-size: 44px; color: var(--accent); transform: rotate(-6deg); line-height: 1; text-shadow: 0 2px 12px rgba(0,0,0,.6); }
+/* hero collage: one tall photo and two small ones, for studios whose logo is too small to fill the hero */
+.collage { position: absolute; inset: 0; display: grid; grid-template-columns: 1.25fr 1fr; grid-template-rows: 1fr 1fr; gap: 3px; background: var(--bg); }
+.collage > div { position: relative; overflow: hidden; background: linear-gradient(170deg, var(--surface-2), #0e0c0c); }
+.collage > div:first-child { grid-row: span 2; }
+.collage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.swatches { position: absolute; top: 12px; right: 12px; z-index: 1; display: flex; gap: 6px; align-items: center; padding: 6px 8px; background: color-mix(in srgb, var(--bg) 70%, transparent); backdrop-filter: blur(6px); }
+.swatches span { font-size: 11px; color: var(--muted); margin-right: 2px; }
+.sw { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--line); cursor: pointer; padding: 0; }
+.sw[aria-pressed="true"] { border-color: var(--fg); }
+.eyebrow { font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+.hero .eyebrow { color: var(--accent); }
+.hero h1 {
+  font-family: var(--f-display); font-weight: 800; text-transform: uppercase;
+  font-size: clamp(34px, 10.5vw, 52px); line-height: .98; letter-spacing: .02em; margin: 8px 0 0;
+  text-wrap: balance;
+}
+.hero h1 em { font-style: normal; color: var(--accent); }
+.hero h1.hero-wordmark { margin-top: 12px; }
+.hero-wordmark img { display: block; width: clamp(170px, 50vw, 244px); height: auto; }
+.hero .hero-cta { display: none; }   /* кнопка под заголовком — только в cinema на компьютере */
+.hero p { margin: 0; color: var(--muted); max-width: 40ch; }
+.benefits { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.benefits li { display: grid; grid-template-columns: 14px 1fr; gap: 10px; font-size: 14px; }
+.benefits li::before { content: ""; width: 7px; height: 7px; margin-top: 8px; background: var(--accent); transform: rotate(45deg); }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); border-block: 1px solid var(--line); }
+.stats div { padding: 14px 4px; display: grid; gap: 2px; align-content: start; }
+.stats div + div { border-left: 1px solid var(--line); padding-left: 12px; }
+.stats b { font-family: var(--f-display); font-weight: 600; font-size: 20px; font-variant-numeric: tabular-nums; }
+.stats span { font-size: 12px; color: var(--muted); line-height: 1.3; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  padding: 16px 22px; border: 0; cursor: pointer; text-decoration: none;
+  background: var(--accent); color: var(--accent-ink);
+  font-family: var(--f-display); font-weight: 600; font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+  clip-path: var(--chamfer);
+  transition: filter .15s, opacity .15s;
+}
+.btn:hover { filter: brightness(1.12); }
+.btn:disabled { opacity: .5; cursor: progress; }
+.btn.ghost { background: var(--surface-2); color: var(--fg); }
+.btn.wide { width: 100%; }
+
+/* section heads */
+section { display: grid; gap: 18px; scroll-margin-top: 80px; }
+.h2 { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.h2 h2 { font-family: var(--f-display); font-weight: 600; font-size: 20px; letter-spacing: .06em; text-transform: uppercase; margin: 0; text-wrap: balance; }
+.h2 span { font-size: 12px; color: var(--muted); text-align: right; min-width: 0; }
+
+/* chips: filters, amounts and form options share one look */
+.chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; }
+.chips::-webkit-scrollbar { display: none; }
+.chip {
+  flex: none; padding: 9px 15px; border: 1px solid var(--line); background: transparent; cursor: pointer;
+  font-size: 14px; color: var(--fg); border-radius: 999px; font-variant-numeric: tabular-nums;
+  transition: background .15s, border-color .15s, color .15s;
+}
+.chip:hover { border-color: var(--muted); }
+.chips .chip { color: var(--muted); }
+.chip[aria-pressed="true"], .chips .chip[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.chip:disabled { opacity: .35; cursor: default; }
+
+/* portfolio */
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-flow: dense; gap: 4px; }
+.tile {
+  position: relative; aspect-ratio: 3 / 4; max-width: 100%; border: 0; padding: 0; cursor: pointer; overflow: hidden;
+  background:
+    radial-gradient(circle at 30% 20%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 65%),
+    linear-gradient(170deg, var(--surface-2), #0e0c0c);
+  color: color-mix(in srgb, var(--fg) 60%, transparent);
+}
+/* every 5th tile is tall: 5 tiles fill exactly two rows of three */
+.tile.tall { grid-row: span 2; aspect-ratio: auto; }   /* класс ставит renderGrid: только у полных пятёрок */
+.tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
+.tile:hover img { transform: scale(1.04); }
+.tile img, .hero-art img { position: absolute; inset: 0; }
+.tile .glyph { position: absolute; inset: 22%; }
+.tile .cap { position: absolute; left: 8px; bottom: 6px; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.note { font-size: 13px; color: var(--muted); margin: 0; }
+
+/* prices */
+.prices { display: grid; }
+.price { display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; padding: 16px 0; border-bottom: 1px dashed var(--line); }
+.price b { font-weight: 700; }
+.price .p { font-family: var(--f-display); font-weight: 600; font-size: 15px; font-variant-numeric: tabular-nums; white-space: nowrap; align-self: center; grid-row: span 2; }
+.price small { color: var(--muted); font-size: 13px; }
+.facts { display: grid; gap: 8px; }
+.fact { display: flex; gap: 10px; align-items: center; padding: 12px 14px; border: 1px solid var(--line); background: var(--surface); font-size: 14px; }
+.fact::before { content: "✓"; color: var(--accent); font-weight: 700; }
+
+/* masters */
+.masters { display: grid; grid-auto-flow: column; grid-auto-columns: 72%; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -16px; padding-inline: 16px; scroll-padding-inline: 16px; scrollbar-width: none; }
+.masters::-webkit-scrollbar { display: none; }
+.arrows.desk { display: none; }
+.master { scroll-snap-align: start; display: grid; gap: 12px; align-content: start; }
+.master .pic {
+  position: relative; aspect-ratio: 4 / 5; max-width: 100%; overflow: hidden; display: grid; place-items: center;
+  background: radial-gradient(circle at 50% 30%, color-mix(in srgb, var(--accent) 24%, transparent), transparent 65%), var(--surface);
+  border: 1px solid var(--line);
+  font-family: var(--f-display); font-weight: 800; font-size: 44px; color: color-mix(in srgb, var(--fg) 30%, transparent);
+}
+.master .pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.master b { font-family: var(--f-display); font-weight: 600; font-size: 15px; letter-spacing: .04em; text-transform: uppercase; }
+.master .role { color: var(--accent); font-size: 13px; font-weight: 600; }
+.master p { margin: 0; font-size: 14px; color: var(--muted); }
+.team-pic { overflow: hidden; clip-path: var(--chamfer); }
+.team-pic img { display: block; width: 100%; height: auto; }
+.masters.names-only {
+  grid-auto-flow: row;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  grid-auto-columns: auto;
+  gap: 12px;
+  overflow: visible;
+  margin-inline: 0;
+  padding-inline: 0;
+}
+.names-only .master { padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); }
+.masters.booking-cards { gap: 20px; }
+.booking-cards .master { min-width: 0; grid-template-rows: auto 1fr auto; align-content: stretch; }
+.booking-cards .pic { aspect-ratio: 3 / 4; }
+.booking-cards .pic img { object-fit: cover; object-position: top center; }
+@media (width > 768px) {
+  .masters.booking-cards {
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-flow: row;
+    grid-auto-columns: auto;
+    overflow: visible;
+    margin-inline: 0;
+    padding-inline: 0;
+  }
+  #masters:has(.booking-cards) .swipe { display: none; }
+  .booking-cards .btn { padding-inline: 12px; }
+}
+
+/* steps */
+.steps { display: grid; counter-reset: s; }
+.step { display: grid; grid-template-columns: 44px 1fr; gap: 14px; padding-bottom: 18px; position: relative; }
+.step::before {
+  counter-increment: s; content: counter(s, decimal-leading-zero);
+  width: 44px; height: 44px; display: grid; place-items: center;
+  border: 1px solid var(--line); font-family: var(--f-display); font-weight: 600; font-size: 13px; color: var(--accent);
+}
+.step:not(:last-child)::after { content: ""; position: absolute; left: 22px; top: 44px; bottom: 0; width: 1px; background: var(--line); }
+.step b { display: block; margin-top: 2px; }
+.step p { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+
+/* certificate */
+.cert {
+  position: relative; overflow: hidden; padding: 24px 20px; display: grid; gap: 16px;
+  background:
+    repeating-linear-gradient(135deg, transparent 0 14px, color-mix(in srgb, var(--accent) 7%, transparent) 14px 15px),
+    var(--surface);
+  border: 1px solid var(--line); clip-path: var(--chamfer);
+}
+.cert h3 { font-family: var(--f-display); font-weight: 800; font-size: 22px; text-transform: uppercase; letter-spacing: .03em; margin: 0; line-height: 1.1; }
+.cert h3 em { font-style: normal; color: var(--accent); }
+.cert p { margin: 0; color: var(--muted); font-size: 14px; }
+.amounts { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* reviews */
+.reviews { display: grid; grid-auto-flow: column; grid-auto-columns: 84%; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -16px; padding-inline: 16px; scroll-padding-inline: 16px; scrollbar-width: none; }
+.reviews::-webkit-scrollbar { display: none; }
+.review { scroll-snap-align: start; background: var(--surface); border: 1px solid var(--line); padding: 18px; display: grid; gap: 10px; align-content: start; }
+.review .stars { color: var(--accent); letter-spacing: 3px; font-size: 13px; }
+.review p { margin: 0; font-size: 14px; }
+.review small { color: var(--muted); font-size: 12px; }
+.review.score { align-content: center; justify-items: start; border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.review.score b { font-family: var(--f-display); font-weight: 800; font-size: 48px; line-height: 1; font-variant-numeric: tabular-nums; }
+.review.score .stars { font-size: 18px; }
+
+/* faq */
+details { border-bottom: 1px solid var(--line); }
+summary { list-style: none; cursor: pointer; padding: 16px 0; display: flex; justify-content: space-between; gap: 16px; font-weight: 700; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-family: var(--f-display); color: var(--accent); transition: transform .2s; }
+details[open] summary::after { transform: rotate(45deg); }
+details p { margin: 0 0 16px; color: var(--muted); font-size: 14px; }
+.pain-table { width: 100%; table-layout: fixed; border-collapse: collapse; margin-bottom: 16px; background: var(--surface); font-size: clamp(12px, 3.4vw, 14px); line-height: 1.35; }
+.pain-table col:first-child { width: 39%; }
+.pain-table col:nth-child(2) { width: 28%; }
+.pain-table :is(th, td) { padding: 8px clamp(5px, 1.7vw, 14px); border: 1px solid var(--line); text-align: left; overflow-wrap: anywhere; }
+.pain-table thead { background: var(--surface-2); }
+.pain-table tbody th { font-weight: 500; }
+.pain-scale { display: grid; gap: 4px; font-variant-numeric: tabular-nums; }
+.pain-dots { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 2px; width: min(88px, 100%); }
+.pain-dots span { aspect-ratio: 1; border-radius: 50%; background: var(--line); }
+.pain-dots .filled { background: var(--accent); }
+
+/* contacts */
+.contact { display: grid; gap: 14px; background: var(--surface); border: 1px solid var(--line); padding: 20px; }
+.row { display: grid; gap: 2px; }
+.row small { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.row b { font-weight: 500; overflow-wrap: anywhere; }
+.links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.links .btn { padding: 14px 10px; font-size: 11px; }
+footer { text-align: center; font-size: 12px; color: var(--muted); }
+
+/* bottom nav */
+.nav {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 6;
+  padding: 8px max(16px, env(safe-area-inset-left, 0px)) calc(8px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-right, 0px));
+  background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(12px);
+  border-top: 1px solid var(--line);
+}
+.nav-in { max-width: 520px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr) 1.4fr; gap: 6px; align-items: center; }
+.nav-in.has-piercing { grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.2fr); }
+.nav a { text-decoration: none; text-align: center; font-size: 11px; color: var(--muted); padding: 8px 0; display: grid; gap: 3px; justify-items: center; }
+.nav a svg { width: 20px; height: 20px; }
+.nav .btn { padding: 13px 8px; font-size: 11px; }
+
+.service-sections { display: grid; gap: 28px; margin-top: -24px; scroll-margin-top: 80px; }
+.service-tablist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.service-tablist.has-training { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.service-tab {
+  min-height: 56px; padding: 10px;
+  background: var(--surface); border: 1px solid var(--line); color: var(--fg);
+  font-family: var(--f-display); font-size: clamp(11px, 1.6vw, 16px); font-weight: 700;
+  line-height: 1.35; letter-spacing: .04em; text-transform: uppercase; cursor: pointer;
+}
+.service-tab:hover { border-color: var(--accent); }
+.service-tab[aria-selected="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.service-panel { display: grid; gap: 38px; }
+.training-tablist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.training-tab { min-height: 44px; font-size: clamp(11px, 1.4vw, 13px); padding-inline: 6px; }
+.training-tab[aria-selected="true"] { background: var(--surface-2); color: var(--accent); }
+.training-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+.training-grid:has(.course-details[open]) { align-items: start; }
+.training-card { display: grid; grid-template-rows: auto 1fr auto auto; gap: 12px; padding: clamp(14px, 3vw, 20px); border: 1px solid var(--line); background: var(--surface); min-width: 0; }
+.course-heading { display: grid; gap: 5px; }
+.training-card h3 { font: 600 17px/1.4 var(--f-display); margin: 0; }
+.training-card p { margin: 0; color: var(--muted); font-size: 14px; }
+.course-price { font: 700 20px/1.2 var(--f-display); }
+.course-installment { color: var(--muted); font-size: 12px; }
+.course-badge { justify-self: start; border: 1px solid var(--line); color: var(--accent); font-size: 11px; padding: 2px 7px; }
+.course-details { border-top: 1px solid var(--line); }
+.course-details > summary { padding-block: 10px; font-size: 13px; }
+.course-details > summary::after { content: "▾"; }
+.course-details[open] > summary::after { transform: rotate(180deg); }
+.course-details h4 { margin: 0 0 6px; font-size: 13px; }
+.course-details ul { margin: 0 0 12px; padding-left: 18px; color: var(--muted); font-size: 13px; }
+.course-details li + li { margin-top: 4px; }
+.course-details li::marker { color: var(--accent); }
+.course-details li b { color: var(--fg); white-space: nowrap; }
+.training-card .btn { font-size: 11px; padding: 12px 10px; }
+
+@media (max-width: 768px) {
+  .service-tablist.has-training .service-tab { font-size: 11px; padding-inline: 4px; white-space: nowrap; }
+  body.service-tabs { padding-bottom: 75px; }
+  .service-tabs .app { padding-bottom: env(safe-area-inset-bottom, 0px); }
+  .service-tabs .nav { z-index: 1000; padding: 0 0 env(safe-area-inset-bottom, 0px); }
+  .service-tabs .nav-in { display: flex; align-items: center; justify-content: space-between; gap: 4px; padding: 8px 10px; }
+  .service-tabs .nav-in a { flex: 1; min-width: 0; font-size: 9px; padding: 4px 2px; text-align: center; white-space: nowrap; }
+  .service-tabs .nav-in .btn { flex-shrink: 0; padding: 8px 12px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+  .service-tabs .nav-in.has-training a { flex: 1; min-width: 0; font-size: 8.5px; padding: 4px 1px; }
+  .service-tabs .nav-in.has-training .btn { flex-shrink: 0; padding: 8px 10px; font-size: 10px; white-space: nowrap; }
+  .service-tabs #layer { position: relative; z-index: 1001; }
+  .service-tabs #splash { z-index: 1002; }
+}
+@media (width > 768px) {
+  .service-tabs .nav { display: none; }
+  .service-tabs .app { padding-bottom: 64px; }
+}
+@media (768px < width < 960px) {
+  .service-tabs .top { flex-wrap: wrap; row-gap: 6px; }
+  .service-tabs .top-links { display: flex; flex: 1 0 100%; order: 1; align-items: center; justify-content: space-between; gap: 6px; }
+  .service-tabs .top-links a { color: var(--muted); font-size: 11px; text-decoration: none; white-space: nowrap; }
+  .service-tabs .top-links .btn { padding: 8px 10px; font-size: 10px; }
+  .service-tabs :is(section, .service-sections, .jewelry-heading) { scroll-margin-top: 122px; }
+}
+@media (min-width: 960px) {
+  .service-sections { margin-top: -48px; gap: 36px; scroll-margin-top: 96px; }
+  .service-panel { gap: 56px; }
+}
+
+/* piercing and jewelry */
+.piercing-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.piercing-actions .btn { flex: 1 1 190px; }
+.piercing-service.price { grid-template-columns: minmax(0, 1fr) auto; }
+.booking-jewelry-price { justify-self: start; font-size: 13px; }
+.jewelry-heading { scroll-margin-top: 92px; }
+.jewelry-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.jewelry-grid:empty, #jewelry-status:empty { display: none; }
+.jewelry-card { display: grid; grid-template-rows: auto 1fr; min-width: 0; padding: 0; background: var(--surface); border: 1px solid var(--line); text-align: left; cursor: pointer; }
+.jewelry-card:hover { border-color: var(--muted); }
+.jewelry-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.jewelry-photo { display: grid; place-items: center; aspect-ratio: 1; background: var(--bg); overflow: hidden; }
+.jewelry-photo img { width: 100%; height: 100%; object-fit: cover; }
+.jewelry-card-body { display: grid; align-content: space-between; gap: 6px; padding: 12px; overflow-wrap: anywhere; }
+.jewelry-card-body b { font-weight: 600; font-size: 14px; line-height: 1.3; }
+.jewelry-price { color: var(--accent); font-weight: 700; font-variant-numeric: tabular-nums; }
+.jewelry-detail { width: 100%; max-height: min(46vh, 360px); object-fit: contain; background: var(--bg); }
+.jewelry-description { display: grid; gap: 4px; }
+.jewelry-description h4 { margin: 0; font-size: 13px; font-weight: 700; color: var(--muted); }
+.jewelry-desc { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.jewelry-source { width: fit-content; color: var(--muted); font-size: 14px; }
+.jewelry-choice, .booking-master { display: grid; gap: 4px; padding: 12px; border: 1px solid var(--line); overflow-wrap: anywhere; }
+.jewelry-empty { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.jewelry-empty p { margin: 0; }
+@media (min-width: 960px) {
+  .piercing-actions .btn { flex: 0 1 auto; }
+  .jewelry-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+}
+
+/* bottom sheets: booking, certificate, result */
+.overlay { position: fixed; inset: 0; z-index: 20; background: rgba(0,0,0,.8); display: grid; align-items: end; justify-items: center; animation: fade .2s ease-out; }
+@keyframes fade { from { opacity: 0; } }
+.sheet {
+  width: 100%; max-width: 520px; max-height: 94%; overflow-y: auto;
+  background: var(--surface); border-top: 2px solid var(--accent);
+  padding: 22px max(16px, env(safe-area-inset-right, 0px)) calc(22px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+  display: grid; gap: 20px; animation: up .25s ease-out;
+}
+@keyframes up { from { transform: translateY(24px); opacity: .6; } }
+.sheet-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.sheet-head h3 { margin: 0; font-family: var(--f-display); font-weight: 600; font-size: 17px; letter-spacing: .06em; text-transform: uppercase; }
+.sheet-head p { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+.x { background: none; border: 1px solid var(--line); width: 40px; height: 40px; cursor: pointer; font-size: 20px; flex: none; color: var(--fg); }
+.x:hover { border-color: var(--muted); }
+
+.messengers { display: grid; grid-template-columns: repeat(auto-fit, minmax(58px, 1fr)); gap: 8px; }
+.messengers a { display: grid; justify-items: center; gap: 6px; text-decoration: none; font-size: 11px; color: var(--muted); padding: 10px 4px; border: 1px solid var(--line); transition: border-color .15s, color .15s; }
+.messengers a:hover { border-color: var(--fg); color: var(--fg); }
+.messengers svg { width: 22px; height: 22px; color: var(--fg); }
+.or { display: flex; align-items: center; gap: 12px; font-size: 12px; color: var(--muted); }
+.or::before, .or::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+form { display: grid; gap: 18px; }
+.field { display: grid; gap: 8px; min-width: 0; }
+.lbl { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.lbl i { font-style: normal; text-transform: none; letter-spacing: 0; opacity: .7; }
+.field input, .field select, .field textarea {
+  width: 100%; min-height: 52px; background: var(--bg); border: 1px solid var(--line); border-radius: 0;
+  padding: 14px; font-size: 16px; transition: border-color .15s;
+}
+.field input:hover, .field select:hover, .field textarea:hover { border-color: color-mix(in srgb, var(--muted) 50%, var(--line)); }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); }
+.field select { cursor: pointer; color-scheme: dark; }
+@supports (appearance: base-select) and selector(::picker(select)) {
+  .field select, .field select::picker(select) { appearance: base-select; }
+  .field select { align-items: center; gap: 12px; }
+  .field select:open { border-color: var(--accent); }
+  .field select::picker-icon { color: var(--accent); transition: transform .15s; }
+  .field select:open::picker-icon { transform: rotate(180deg); }
+  .field select::picker(select) {
+    box-sizing: border-box; min-inline-size: anchor-size(width);
+    margin-block-start: 5px; padding: 5px;
+    background: var(--surface-2); color: var(--fg); border: 1px solid var(--line);
+    border-radius: 6px; box-shadow: 0 14px 30px #0008;
+  }
+  .field select option {
+    min-block-size: 44px; padding: 10px 12px; align-items: center; gap: 12px;
+    border-radius: 3px; cursor: pointer;
+  }
+  .field select option:hover { background: var(--surface); }
+  .field select option:checked {
+    background: color-mix(in srgb, var(--accent) 15%, var(--surface)); color: var(--accent); font-weight: 700;
+  }
+  .field select option:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .field select option::checkmark { order: 1; margin-inline-start: auto; color: var(--accent); }
+}
+.field input[aria-invalid="true"] { border-color: #e5484d; }
+.field ::placeholder { color: color-mix(in srgb, var(--muted) 75%, transparent); }
+.field textarea { min-height: 88px; resize: vertical; line-height: 1.5; }
+.err { font-size: 12px; color: #e5484d; }
+.consent { display: grid; grid-template-columns: 22px 1fr; gap: 10px; font-size: 12px; color: var(--muted); line-height: 1.45; cursor: pointer; }
+.consent input { width: 20px; height: 20px; margin: 0; accent-color: var(--accent); cursor: pointer; }
+.consent a { color: var(--fg); }
+
+/* calendar */
+.cal { border: 1px solid var(--line); background: var(--bg); padding: 12px; display: grid; gap: 10px; }
+.cal-head { display: flex; align-items: center; justify-content: space-between; }
+.cal-head b { font-weight: 700; text-transform: capitalize; }
+.cal-head button { width: 34px; height: 34px; display: grid; place-items: center; background: none; border: 1px solid var(--line); cursor: pointer; color: var(--fg); padding: 0; }
+.cal-head button:disabled { opacity: .3; cursor: default; }
+.cal-head svg { width: 16px; height: 16px; }
+.cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
+.cal-grid span { font-size: 11px; color: var(--muted); padding-bottom: 4px; }
+.day { aspect-ratio: 1; max-width: 100%; border: 1px solid transparent; background: none; cursor: pointer; font-size: 14px; font-variant-numeric: tabular-nums; padding: 0; }
+.day:hover:not(:disabled) { border-color: var(--line); }
+.day:disabled { color: color-mix(in srgb, var(--muted) 40%, transparent); cursor: default; }
+.day.today { border-color: var(--line); }
+.day[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 700; }
+.slots { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* result */
+.done { display: grid; justify-items: center; text-align: center; gap: 12px; padding-block: 12px 4px; }
+.done .tick { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; background: color-mix(in srgb, var(--ok) 18%, transparent); color: var(--ok); }
+.done .tick svg { width: 30px; height: 30px; }
+.done h3 { margin: 0; font-family: var(--f-display); font-weight: 600; font-size: 18px; text-transform: uppercase; letter-spacing: .05em; }
+.done p { margin: 0; color: var(--muted); font-size: 14px; max-width: 34ch; }
+.summary { display: grid; gap: 6px; background: var(--bg); border: 1px solid var(--line); padding: 14px; font-size: 14px; }
+.summary div { display: flex; justify-content: space-between; gap: 12px; }
+.summary span { color: var(--muted); }
+.summary b { font-weight: 600; text-align: right; overflow-wrap: anywhere; }
+.demo { font-size: 12px; color: var(--muted); border: 1px dashed var(--line); padding: 10px 12px; text-align: center; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+/* launch splash: only in the installed app, continues the system splash in the same colour */
+#splash { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; align-content: center; gap: 22px; transition: opacity .4s ease; }
+#splash img { width: 132px; height: 132px; object-fit: cover; }
+#splash b { font-family: var(--f-display); font-weight: 600; font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: #fff; }
+#splash i { position: relative; width: 132px; height: 2px; overflow: hidden; background: rgba(255,255,255,.15); }
+#splash i::after { content: ""; position: absolute; inset: 0; width: 40%; background: var(--accent); animation: loading 1.1s ease-in-out infinite; }
+@keyframes loading { from { transform: translateX(-100%); } to { transform: translateX(260%); } }
+#splash.out { opacity: 0; pointer-events: none; }
+.ios-steps { margin: 0; padding-left: 20px; display: grid; gap: 10px; font-size: 14px; color: var(--muted); }
+.ios-steps b { color: var(--fg); }
+footer { display: grid; gap: 6px; }
+footer a { color: var(--muted); }
+
+/* full-screen photo viewer */
+.viewer {
+  position: fixed; inset: 0; z-index: 30; background: #050404;
+  display: grid; grid-template-rows: auto 1fr auto;
+  padding-top: env(safe-area-inset-top, 0px);
+  animation: fade .2s ease-out;
+}
+.v-top { display: flex; align-items: center; gap: 12px; padding: 12px max(16px, env(safe-area-inset-right, 0px)) 12px max(16px, env(safe-area-inset-left, 0px)); }
+.v-count { font-family: var(--f-display); font-weight: 600; font-size: 13px; letter-spacing: .08em; font-variant-numeric: tabular-nums; }
+.v-title { flex: 1; min-width: 0; color: var(--muted); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.v-stage { position: relative; min-height: 0; overflow: hidden; color: color-mix(in srgb, var(--fg) 45%, transparent); touch-action: pan-y; }
+.v-frame { position: absolute; inset: 0; }
+.v-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation: swap .18s ease-out; }
+@keyframes swap { from { opacity: .4; } }
+.v-frame .glyph { position: absolute; inset: 30%; }
+.v-nav {
+  position: absolute; top: 50%; transform: translateY(-50%); z-index: 1;
+  width: 46px; height: 46px; border-radius: 50%; cursor: pointer;
+  display: grid; place-items: center; padding: 0;
+  border: 1px solid color-mix(in srgb, var(--fg) 25%, transparent);
+  background: color-mix(in srgb, var(--bg) 55%, transparent); backdrop-filter: blur(6px);
+  color: var(--fg);
+}
+.v-nav svg { width: 20px; height: 20px; }
+.v-nav:hover { background: color-mix(in srgb, var(--bg) 80%, transparent); }
+.v-nav.prev { left: max(12px, env(safe-area-inset-left, 0px)); }
+.v-nav.next { right: max(12px, env(safe-area-inset-right, 0px)); }
+.v-bottom { width: 100%; max-width: 520px; margin: 0 auto; display: grid; gap: 12px; padding: 12px max(16px, env(safe-area-inset-right, 0px)) calc(16px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+
+/* header links: only on wide screens, where the bottom bar is gone */
+.top-links { display: none; }
+
+@media (width > 768px) {
+  .hero.banner { grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; padding-top: clamp(8px, 2vh, 16px); }
+  .hero.banner > .hero-art { grid-column: 1; grid-row: 1; align-self: center; width: 100%; max-width: none; aspect-ratio: 1 / 1; border-radius: 16px; clip-path: none; }
+  .hero.banner > .hero-copy { display: grid; grid-column: 2; grid-row: 1; align-self: center; gap: clamp(8px, 1.5vh, 12px); min-width: 0; }
+  .hero.banner .hero-wordmark { margin-top: 8px; }
+  .hero.banner .hero-wordmark img { width: clamp(180px, 21vw, 210px); max-width: 100%; }
+  .hero.banner .benefits { gap: 5px; }
+  .hero.banner .stats div { padding-block: 9px; }
+  .hero.banner .hero-copy > .btn { order: 1; justify-self: start; width: auto; }
+}
+
+@media (768px < width < 960px) {
+  .container:has(> .hero.banner) { max-width: none; }
+}
+
+/* desktop: wider page, two-column hero, grids instead of swipe rows */
+@media (min-width: 960px) {
+  .container { max-width: 1180px; }
+  .app { padding-inline: 40px; padding-bottom: 64px; gap: 96px; }
+  .top { margin-inline: -40px; padding-inline: 40px; padding-block: 16px; margin-bottom: -64px; }
+  .brand b { font-size: 14px; }
+  .top-links { display: flex; align-items: center; gap: 28px; margin-left: auto; }
+  .service-tabs .top-links { gap: clamp(10px, calc(8vw - 67px), 28px); }
+  .top-links a { text-decoration: none; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); transition: color .15s; }
+  .top-links a:hover { color: var(--fg); }
+  .top-links .btn { padding: 12px 20px; color: var(--accent-ink); }
+  .socials { margin-left: 8px; }
+  .nav { display: none; }
+
+  .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 64px; row-gap: 24px; align-content: start; padding-top: 24px; }
+  .hero > .hero-art { grid-column: 1; grid-row: 1 / span 6; align-self: start; }
+  .hero > :not(.hero-art) { grid-column: 2; }
+  .hero > div:nth-child(2) { align-self: end; }
+  .hero h1 { font-size: clamp(40px, 4.2vw, 60px); }
+  .hero p { font-size: 17px; max-width: 46ch; }
+  .hero .btn.wide { width: auto; justify-self: start; padding-inline: 40px; }
+  /* desktop can use its own hero picture and shape (e.g. the full VK cover) */
+  .hero-art { aspect-ratio: var(--ar-d, var(--ar, 4 / 5)); }
+  .hero.aligned > .hero-art { grid-row: 1; align-self: stretch; aspect-ratio: auto; }
+  .hero.aligned > .hero-copy { display: grid; gap: 24px; min-width: 0; align-self: start; }
+  /* широкое фото (шапка VK) — сверху на всю ширину, под ним текст ровной сеткой:
+     слева подпись, заголовок и кнопка; справа описание и сразу под ним пункты; внизу полоса с цифрами */
+  .hero.wide { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: 80px; row-gap: 32px; }
+  .hero.wide > .hero-art { grid-column: 1 / -1; grid-row: 1; margin-bottom: 16px; }
+  .hero.wide > div:nth-child(2) { grid-column: 1; grid-row: 2 / span 2; align-self: start; }
+  .hero.wide h1 { font-size: clamp(44px, 4.4vw, 64px); }
+  /* описание — вровень с верхом букв большого заголовка: подпись (17px) + отступ h1 (8px) + запас над буквами h1 (~11.5% кегля)
+     минус запас над буквами описания (7.5px) */
+  .hero.wide > p { grid-column: 2; grid-row: 2; align-self: start; margin: calc(17.5px + clamp(44px, 4.4vw, 64px) * .115) 0 0; font-size: 18px; line-height: 1.5; color: var(--fg); opacity: .82; }
+  /* кнопка — часть блока заголовка, в 40px под ним; общая нижняя кнопка на компьютере не нужна */
+  .hero.wide .hero-cta { display: inline-flex; margin-top: 40px; padding-inline: 40px; }
+  .hero.wide > .btn { display: none; }
+  .hero.wide > .benefits { grid-column: 2; grid-row: 3; align-self: start; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 14px; }
+  .hero.wide > .stats { grid-column: 1 / -1; grid-row: 4; grid-template-columns: repeat(var(--n, 3), 1fr); margin-top: 16px; }
+  .hero.wide .stats div { padding-block: 22px; }
+  .hero.wide .stats b { font-size: 34px; }
+  /* heroDesktop: "cinema" — то же, но фото во всю ширину окна, без рамки, плавно уходит в фон */
+  body:has(.hero.cinema) { overflow-x: clip; }   /* 100vw включает полосу прокрутки — без этого появляется горизонтальный скролл */
+  .hero.cinema { padding-top: 0; }
+  .hero.cinema > .hero-art {
+    grid-column: 1 / -1; grid-row: 1; aspect-ratio: 5 / 2; max-height: 76vh;
+    width: 100vw; max-width: none; margin-inline: calc(50% - 50vw); margin-top: -32px; margin-bottom: 40px; clip-path: none; background: var(--bg);   /* -32px: фото вплотную к меню */
+  }
+  .hero.cinema > .hero-art img { object-position: 50% 35%; filter: none; }
+  .hero.cinema > .hero-art::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(to bottom, color-mix(in srgb, var(--bg) 55%, transparent), transparent 22%, transparent 55%, var(--bg) 100%);
+  }
+
+  section { gap: 24px; scroll-margin-top: 96px; }
+  .h2 h2 { font-size: 28px; }
+  .h2 span { font-size: 13px; }
+  .h2 .swipe { display: none; }
+  .chips { margin-inline: 0; padding-inline: 0; flex-wrap: wrap; overflow: visible; }
+
+  /* на компьютере свой ритм: блок из 8 работ на 2 ряда — высокие плитки по краям (колонки 1 и 5), между ними 3 + 3.
+     Мобильный «каждая 5-я высокая» в 5 колонках оставлял дыры */
+  .grid { grid-template-columns: repeat(5, 1fr); gap: 6px; grid-auto-flow: row dense; }
+  .tile.tall { grid-row: auto; aspect-ratio: 3 / 4; }
+  .tile.tl { grid-column: 1; grid-row: span 2; aspect-ratio: auto; }
+  .tile.tr { grid-column: 5; grid-row: span 2; aspect-ratio: auto; }
+  #more { width: auto; justify-self: center; padding-inline: 40px; }
+
+  .app > #prices { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); column-gap: 64px; align-items: start; }
+  .app > #prices > .h2 { grid-column: 1 / -1; }
+  .app > #prices > .prices { grid-column: 1; grid-row: 2 / span 2; }
+  .app > #prices > .facts, .app > #prices > .btn { grid-column: 2; }
+
+  .masters { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); grid-auto-columns: auto; overflow: visible; margin-inline: 0; padding-inline: 0; row-gap: 32px; column-gap: 16px; }
+  /* больше четырёх мастеров — лента по 4 со стрелками, без одинокой карточки во втором ряду */
+  .masters.many { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: calc((100% - 48px) / 4); overflow-x: auto; scroll-behavior: smooth; scroll-padding-inline: 0; }
+  .arrows.desk { display: flex; gap: 8px; }
+  .arrows button { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 1px solid var(--line); color: var(--fg); cursor: pointer; transition: border-color .15s, opacity .15s; }
+  .arrows button:hover { border-color: var(--accent); color: var(--accent); }
+  .arrows button:disabled { opacity: .3; cursor: default; border-color: var(--line); color: var(--fg); }
+  #masters .h2 { align-items: center; }
+
+  /* вопросы: заголовок слева, список справа на всю ширину колонки */
+  .faq { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); column-gap: 64px; align-items: start; }
+  .team-pic { max-height: 560px; }
+  .team-pic img { height: 100%; object-fit: cover; }
+
+  .steps { grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .step { grid-template-columns: 1fr; padding-bottom: 0; }
+  .step:not(:last-child)::after { left: 52px; right: -24px; top: 22px; bottom: auto; width: auto; height: 1px; }
+
+  .cert { grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding: 40px; column-gap: 48px; }
+  .cert > .eyebrow, .cert > h3, .cert > p { grid-column: 1; }
+  .cert > .amounts { grid-column: 2; grid-row: 1 / span 2; align-self: end; }
+  .cert > .btn { grid-column: 2; grid-row: 3; }
+  .cert h3 { font-size: 34px; }
+
+  .reviews { grid-auto-flow: row; grid-template-columns: repeat(3, 1fr); grid-auto-columns: auto; overflow: visible; margin-inline: 0; padding-inline: 0; }
+
+  .faq details { max-width: none; }
+  details { max-width: 820px; }
+  .contact { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 32px; gap: 20px 32px; }
+  .contact .links { grid-column: 1 / -1; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+  /* installing as an app only makes sense on a phone */
+  #install { display: none !important; }
+
+  /* sheets open in the middle of the screen, not at the bottom */
+  .overlay { align-items: center; }
+}
+
+</style>
+
+<div id="root" data-accent="red"></div>
+
+<script>
+/* ============================================================
+   ДАННЫЕ КЛИЕНТА — меняешь только этот блок под каждого мастера.
+   accent: "red" | "orange" | "gold" | "mono" | "teal"
+   logo / heroPhoto / portfolio.src / masters.photo: путь к фото или "".
+   Если файла нет, вместо фото покажется заглушка.
+   Пустые phone / whatsapp / telegram / vk / max просто скрываются.
+   leadEndpoint: адрес, куда уходят заявки (POST JSON). Пусто = демо-режим.
+   ============================================================ */
+const CLIENT = {
+  "studio": "Ve4Nost",
+  "pageTitle": "Ve4Nost — Тату и пирсинг студия в Екатеринбурге",
+  "supabaseContent": true,
+  "accentBrandFour": true,
+  "markText": "V4",
+  "logo": "photos/logo.jpg",
+  "appIcon": "favicon.png",
+  "manifestFile": "manifest.json",
+  "accent": "teal",
+  "palette": "deep-teal",
+  "themeColor": "#060b0d",
+  "fullWidthHeader": true,
+  "showColorPicker": false,
+  "deployDir": "ve4nost",
+  "noindex": true,
+  "city": "Екатеринбург",
+  "eyebrow": "Тату и пирсинг • Екатеринбург",
+  "masterFirst": "Ve4",
+  "masterLast": "Nost",
+  "signature": "",
+  "heroPhoto": "photos/hero-banner.jpg",
+  "heroAlt": "Место, где искусство остаётся на ВЕЧНОСТЬ",
+  "heroWordmark": {
+    "src": "photos/logo.png",
+    "width": 1435,
+    "height": 741
+  },
+  "heroAspect": "1/1",
+  "heroDesktop": "banner",
+  "bookCta": "Записаться",
+  "intro": "Тату и пирсинг для тех, кто не боится выделяться. Каждый эскиз — точно под тебя, без банальщины.",
+  "benefits": [
+    "Эскиз под вас — не копируем из интернета",
+    "Тату и пирсинг в одной студии на Академическом",
+    "Стерильно: одноразовые иглы и инструменты",
+    "Обучение тату-мастеров и коворкинг"
+  ],
+  "stats": [
+    {
+      "value": "5.0",
+      "label": "рейтинг в 2ГИС"
+    },
+    {
+      "value": "91",
+      "label": "оценка клиентов"
+    },
+    {
+      "value": "24/7",
+      "label": "по записи"
+    }
+  ],
+  "worksNote": "",
+  "serviceTabs": true,
+  "trainingPrograms": [
+    {
+      "category": "tattoo",
+      "title": "Курс «ЭКСПРЕСС»",
+      "price": "30 000 ₽",
+      "description": "Краткий курс для быстрого прохождения (7 дней).",
+      "program": [
+        "1 день — теория (4–5 ч).",
+        "2 день — основы контура, тонкие и толстые контуры.",
+        "3 день — авторский випшейдинг, работа с тенями и эскиз.",
+        "4 день — плотный закрас и эскиз.",
+        "5 день — продолжение выбранного эскиза.",
+        "6 день — модель.",
+        "7 день — экзаменационная модель."
+      ],
+      "includes": [
+        "Расходники, оборудование и сертификат о прохождении."
+      ]
+    },
+    {
+      "category": "tattoo",
+      "title": "Базовый курс «НАЧИНАЮЩИЙ»",
+      "price": "37 000 ₽",
+      "installment": "4 500 ₽ / занятие",
+      "description": "1–2 занятия в неделю, около 1–2,5 месяца.",
+      "program": [
+        "Теория (4–5 ч) и контуры.",
+        "Работа с тенями, переходами и градиентами, подготовка эскиза.",
+        "Плотный закрас.",
+        "Три модели, экзамен и выпускное занятие (1–1,5 ч)."
+      ],
+      "includes": [
+        "Расходники, оборудование, домашние задания и тесты.",
+        "Урок по развитию и началу работы, доступ в закрытый канал учеников и сертификат."
+      ]
+    },
+    {
+      "category": "tattoo",
+      "title": "Базовый курс «СТАНДАРТ»",
+      "price": "55 000 ₽",
+      "installment": "4 900 ₽ / занятие",
+      "description": "Полный базовый курс, 1–2 занятия в неделю, около 2 месяцев.",
+      "program": [
+        "Теория, тонкий контур и надписи.",
+        "Толстый контур и начало эскиза.",
+        "Авторский випшейдинг, тени и градиенты.",
+        "Плотный закрас и работа с грейвошем (череп).",
+        "Миниатюрные татуировки.",
+        "Четыре модели, экзамен и выпускное занятие (1–1,5 ч)."
+      ],
+      "includes": [
+        "Расходники, оборудование, домашние задания и тесты.",
+        "Урок по развитию и маркетингу, доступ в закрытый канал учеников и сертификат."
+      ]
+    },
+    {
+      "category": "tattoo",
+      "title": "Базовый курс «ПРО-МАСТЕР»",
+      "price": "75 000 ₽",
+      "installment": "5 300 ₽ / занятие",
+      "description": "Полный курс, 2–3 занятия в неделю, около 2 месяцев.",
+      "program": [
+        "Вся программа «Стандарта».",
+        "Олд скул и работа со сложными иглами.",
+        "Изучение цвета, акварельная техника и цветные мини-татуировки.",
+        "Шесть моделей, экзамен и выпускное занятие (1–1,5 ч)."
+      ],
+      "includes": [
+        "Расходники, оборудование, домашние задания и тесты.",
+        "Урок по маркетингу, закрытый канал, подарок от студии и сертификат."
+      ]
+    },
+    {
+      "category": "tattoo",
+      "title": "Полный курс «ТОП МАСТЕР» (с руководителем студии)",
+      "price": "110 000 ₽",
+      "installment": "6 600 ₽ / занятие",
+      "description": "2–3 занятия в неделю, около 2 месяцев.",
+      "program": [
+        "Максимальная программа с руководителем студии: все техники, цвет и акварель.",
+        "Секреты полупрозрачных эстетических татуировок.",
+        "Шесть моделей, экзамен и выпускное занятие (1–1,5 ч)."
+      ],
+      "includes": [
+        "Расходники, оборудование, тесты и домашние задания.",
+        "Маркетинг, закрытый канал и сертификат.",
+        "СЮРПРИЗ БОКС с расходниками или тату-машинкой на выбор."
+      ]
+    },
+    {
+      "category": "tattoo",
+      "title": "Повышение квалификации",
+      "price": "от 15 000 ₽",
+      "description": "Отработка выбранных стилей за 3 или 7 дней.",
+      "variants": [
+        {
+          "title": "3 дня отработки одного стиля без модели: лайнворк, графика, грейвош, акварель или олд скул",
+          "price": "15 000 ₽"
+        },
+        {
+          "title": "3 дня отработки одного стиля с моделью и сертификатом",
+          "price": "20 000 ₽"
+        },
+        {
+          "title": "3 дня отработки более двух стилей без модели, с сертификатом",
+          "price": "25 000 ₽"
+        },
+        {
+          "title": "7 дней обучения: 3–4 стиля, отработка на коже, две модели и сертификат",
+          "price": "45 000 ₽"
+        }
+      ]
+    },
+    {
+      "category": "piercing",
+      "title": "Групповой курс «СТАРТ»",
+      "price": "15 000 ₽",
+      "description": "Для тех, кто хочет освоить основы пирсинга и попробовать себя в профессии.",
+      "includes": [
+        "5 дней обучения: теория и 80% практики на силиконовых и живых моделях.",
+        "Основные виды проколов, стерилизация и санитария, подбор украшений.",
+        "Методические материалы, сертификат и первое портфолио."
+      ]
+    },
+    {
+      "category": "piercing",
+      "title": "Индивидуальный курс «МАСТЕР»",
+      "price": "25 000 ₽",
+      "badge": "Самый популярный",
+      "description": "Оптимальный вариант, чтобы начать работать самостоятельно.",
+      "includes": [
+        "Всё из курса «Старт» и индивидуальное обучение один на один.",
+        "Больше практики и живых моделей, персональная постановка руки.",
+        "Разбор анатомии каждого клиента и ошибок, работа с клиентом, подбор украшений под анатомию.",
+        "Поддержка наставника 6 месяцев."
+      ]
+    },
+    {
+      "category": "piercing",
+      "title": "Полный индивидуальный курс «PRO»",
+      "price": "35 000 ₽",
+      "description": "Полная подготовка и выход на работу сразу после обучения.",
+      "includes": [
+        "Всё из курса «Мастер» и расширенная программа с ещё большим числом живых моделей.",
+        "Более сложные виды проколов, нестандартная анатомия, разбор возможных осложнений, коррекция и замена украшений.",
+        "Организация рабочего места, расчёт расходников и формирование прайса.",
+        "Фото работ, создание портфолио и основы продвижения мастера.",
+        "Персональная поддержка 6 месяцев и набор для старта в подарок."
+      ]
+    }
+  ],
+  "pricesTitle": "Цены на тату",
+  "pricesNote": "",
+  "prices": [
+    {
+      "name": "Татуировка",
+      "note": "эскиз под вас",
+      "price": "от 3 500 ₽"
+    },
+    {
+      "name": "Перекрытие татуировки",
+      "note": "",
+      "price": "от 4 500 ₽"
+    },
+    {
+      "name": "Консультация",
+      "note": "",
+      "price": "Бесплатно"
+    }
+  ],
+  "piercing": {
+    "marketUrl": "https://vk.ru/market-211354236?screen=group",
+    "catalogFile": "jewelry.json",
+    "services": [
+      {
+        "name": "Прокол мочки уха",
+        "price": "1 500 ₽"
+      },
+      {
+        "name": "Крыло носа, хеликс, флэт, смайл, лабрет",
+        "price": "2 000 ₽"
+      },
+      {
+        "name": "Септум, бридж, монро, медуза, пупок",
+        "price": "2 300 ₽"
+      },
+      {
+        "name": "Конч, трагус, руук, бровь",
+        "price": "2 100–2 200 ₽"
+      },
+      {
+        "name": "Индастриал, дейс",
+        "price": "3 300–3 500 ₽"
+      }
+    ],
+    "items": [
+      {
+        "title": "Кольцо Кликер - стиралка",
+        "price": "2 600 ₽",
+        "category": "Кликеры",
+        "vkUrl": "https://vk.ru/market/product/koltso-kliker-stiralka-211354236-14047613",
+        "photos": [
+          "photos/jewelry/vk-14047613.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Кольцо Кликер- Оптимус прайм",
+        "price": "3 600 ₽",
+        "category": "Кликеры",
+        "vkUrl": "https://vk.ru/market/product/koltso-kliker-optimus-praym-211354236-14047612",
+        "photos": [
+          "photos/jewelry/vk-14047612.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Банан для пупка- восхождение",
+        "price": "1 700 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/banan-dlya-pupka-voskhozhdenie-211354236-14047611",
+        "photos": [
+          "photos/jewelry/vk-14047611.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет- LAV",
+        "price": "1 700 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-lav-211354236-14037714",
+        "photos": [
+          "photos/jewelry/vk-14037714.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет- Gothic cross",
+        "price": "1 700 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-gothic-cross-211354236-14022889",
+        "photos": [
+          "photos/jewelry/vk-14022889.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет- вертикальный",
+        "price": "1 500 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-vertikalny-211354236-14009228",
+        "photos": [
+          "photos/jewelry/vk-14009228.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет- лотос",
+        "price": "2 800 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-lotos-211354236-14009220",
+        "photos": [
+          "photos/jewelry/vk-14009220.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет- 5KJ",
+        "price": "2 100 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-5kj-211354236-14009219",
+        "photos": [
+          "photos/jewelry/vk-14009219.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет- капсула",
+        "price": "2 000 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-kapsula-211354236-14009214",
+        "photos": [
+          "photos/jewelry/vk-14009214.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет- сердце",
+        "price": "1 600 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-serdtse-211354236-14009209",
+        "photos": [
+          "photos/jewelry/vk-14009209.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Кольцо кликер- WOP",
+        "price": "4 000 ₽",
+        "category": "Кликеры",
+        "vkUrl": "https://vk.ru/market/product/koltso-kliker-wop-211354236-14009206",
+        "photos": [
+          "photos/jewelry/vk-14009206.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Циркуляры- цветные",
+        "price": "1 000 ₽",
+        "category": "Циркуляры",
+        "vkUrl": "https://vk.ru/market/product/tsirkulyary-tsvetnye-211354236-13966600",
+        "photos": [
+          "photos/jewelry/vk-13966600.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет- flower tree",
+        "price": "2 200 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-flower-tree-211354236-13966561",
+        "photos": [
+          "photos/jewelry/vk-13966561.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Пирсинг пупка- Little butterfly",
+        "price": "2 500 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/pirsing-pupka-little-butterfly-211354236-13966552",
+        "photos": [
+          "photos/jewelry/vk-13966552.jpg"
+        ],
+        "description": "Little butterfly"
+      },
+      {
+        "title": "Лабрет- холодное сердце",
+        "price": "3 000 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-kholodnoe-serdtse-211354236-13937265",
+        "photos": [
+          "photos/jewelry/vk-13937265.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет с опалом",
+        "price": "3 200 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-s-opalom-211354236-13937264",
+        "photos": [
+          "photos/jewelry/vk-13937264.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Штанги индастриал - ЦВЕТНЫЕ",
+        "price": "1 800 ₽",
+        "category": "Штанги",
+        "vkUrl": "https://vk.ru/market/product/shtangi-indastrial-tsvetnye-211354236-13937260",
+        "photos": [
+          "photos/jewelry/vk-13937260.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Пирсинг пупка- Golden butterfly",
+        "price": "3 500 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/pirsing-pupka-golden-butterfly-211354236-13937225",
+        "photos": [
+          "photos/jewelry/vk-13937225.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Пирсинг пупка- Silver butterfly",
+        "price": "3 500 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/pirsing-pupka-silver-butterfly-211354236-13937222",
+        "photos": [
+          "photos/jewelry/vk-13937222.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Пирсинг пупка- Snow crown",
+        "price": "6 500 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/pirsing-pupka-snow-crown-211354236-13937216",
+        "photos": [
+          "photos/jewelry/vk-13937216.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Пирсинг пупка- CLAIM",
+        "price": "6 500 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/pirsing-pupka-claim-211354236-13937207",
+        "photos": [
+          "photos/jewelry/vk-13937207.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Пирсинг пупка- rubi",
+        "price": "5 000 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/pirsing-pupka-rubi-211354236-13937203",
+        "photos": [
+          "photos/jewelry/vk-13937203.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Пирсинг пупка- queen love",
+        "price": "4 500 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/pirsing-pupka-queen-love-211354236-13937201",
+        "photos": [
+          "photos/jewelry/vk-13937201.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет/ moonlight",
+        "price": "1 300 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-moonlight-211354236-13741986",
+        "photos": [
+          "photos/jewelry/vk-13741986.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет/ ironia",
+        "price": "1 600 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-ironia-211354236-13741985",
+        "photos": [
+          "photos/jewelry/vk-13741985.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет/ анархия",
+        "price": "3 200 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-anarkhia-211354236-13741984",
+        "photos": [
+          "photos/jewelry/vk-13741984.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет/ corona",
+        "price": "3 200 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-corona-211354236-13741958",
+        "photos": [
+          "photos/jewelry/vk-13741958.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет/ white swan",
+        "price": "2 200 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-white-swan-211354236-13731831",
+        "photos": [
+          "photos/jewelry/vk-13731831.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Кольцо Кликер/ обручалка",
+        "price": "2 200 ₽",
+        "category": "Кликеры",
+        "vkUrl": "https://vk.ru/market/product/koltso-kliker-obruchalka-211354236-13731821",
+        "photos": [
+          "photos/jewelry/vk-13731821.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет/ Lower",
+        "price": "3 800 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-lower-211354236-13731809",
+        "photos": [
+          "photos/jewelry/vk-13731809.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет/ созвездие",
+        "price": "2 500 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-sozvezdie-211354236-13731787",
+        "photos": [
+          "photos/jewelry/vk-13731787.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Банан",
+        "price": "1 000 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/banan-211354236-13675788",
+        "photos": [
+          "photos/jewelry/vk-13675788.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Банан/ слеза",
+        "price": "3 500 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/banan-sleza-211354236-13675786",
+        "photos": [
+          "photos/jewelry/vk-13675786.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Банан/ золото-серебро",
+        "price": "2 000 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/banan-zoloto-serebro-211354236-13675783",
+        "photos": [
+          "photos/jewelry/vk-13675783.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Банан/ цветение эль",
+        "price": "4 800 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/banan-tsvetenie-el-211354236-13675781",
+        "photos": [
+          "photos/jewelry/vk-13675781.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Банан/ четырехлистник",
+        "price": "4 500 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/banan-chetyrekhlistnik-211354236-13675779",
+        "photos": [
+          "photos/jewelry/vk-13675779.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Банан/ хрустальный цветок",
+        "price": "5 000 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/banan-khrustalny-tsvetok-211354236-13675776",
+        "photos": [
+          "photos/jewelry/vk-13675776.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Банан/ интрига ангела",
+        "price": "4 800 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/banan-intriga-angela-211354236-13675774",
+        "photos": [
+          "photos/jewelry/vk-13675774.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Кликер кольцо f3",
+        "price": "2 200 ₽",
+        "category": "Кликеры",
+        "vkUrl": "https://vk.ru/market/product/kliker-koltso-f3-211354236-13675772",
+        "photos": [
+          "photos/jewelry/vk-13675772.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет/ Млечный Путь в серебре",
+        "price": "1 700 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-mlechny-put-v-serebre-211354236-13634989",
+        "photos": [
+          "photos/jewelry/vk-13634989.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет/ Млечный путь в золоте",
+        "price": "1 800 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-mlechny-put-v-zolote-211354236-13634985",
+        "photos": [
+          "photos/jewelry/vk-13634985.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет/ Готический крест",
+        "price": "3 500 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-goticheskiy-krest-211354236-13631120",
+        "photos": [
+          "photos/jewelry/vk-13631120.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет Chrome Hearts",
+        "price": "2 200 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-chrome-hearts-211354236-13631112",
+        "photos": [
+          "photos/jewelry/vk-13631112.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет/ Лист карата",
+        "price": "1 500 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-list-karata-211354236-13623456",
+        "photos": [
+          "photos/jewelry/vk-13623456.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Кольцо Кликер/ Кристалл",
+        "price": "3 000 ₽",
+        "category": "Кликеры",
+        "vkUrl": "https://vk.ru/market/product/koltso-kliker-kristall-211354236-13623452",
+        "photos": [
+          "photos/jewelry/vk-13623452.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет/ Богема",
+        "price": "1 800 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-bogema-211354236-13623448",
+        "photos": [
+          "photos/jewelry/vk-13623448.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет перо",
+        "price": "2 500 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-pero-211354236-13606307",
+        "photos": [
+          "photos/jewelry/vk-13606307.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет/ Искра роскоши",
+        "price": "1 300 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-iskra-roskoshi-211354236-13553690",
+        "photos": [
+          "photos/jewelry/vk-13553690.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет",
+        "price": "1 500 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-211354236-13553688",
+        "photos": [
+          "photos/jewelry/vk-13553688.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Бананы",
+        "price": "2 000 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/banany-211354236-13553687",
+        "photos": [
+          "photos/jewelry/vk-13553687.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Лабрет шип",
+        "price": "1 500 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-ship-211354236-13553670",
+        "photos": [
+          "photos/jewelry/vk-13553670.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно.\n\nРазмер: \n8mm"
+      },
+      {
+        "title": "Банан/ капли",
+        "price": "2 000 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/banan-kapli-211354236-13553654",
+        "photos": [
+          "photos/jewelry/vk-13553654.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно.\n\nРазмер: \n12mm"
+      },
+      {
+        "title": "Лабрет/крест",
+        "price": "1 800 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labretkrest-211354236-13553653",
+        "photos": [
+          "photos/jewelry/vk-13553653.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно.\n\nРазмер: \n8mm 10mm"
+      },
+      {
+        "title": "Лабрет/ звезда",
+        "price": "1 000 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-zvezda-211354236-13553651",
+        "photos": [
+          "photos/jewelry/vk-13553651.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно.\n\nРазмер: \n6mm"
+      },
+      {
+        "title": "Лабрет/ летучая мышь",
+        "price": "1 500 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-letuchaya-mysh-211354236-13553650",
+        "photos": [
+          "photos/jewelry/vk-13553650.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно.\n\nРазмер: \n8mm"
+      },
+      {
+        "title": "Циркуляры",
+        "price": "1 500 ₽",
+        "category": "Циркуляры",
+        "vkUrl": "https://vk.ru/market/product/tsirkulyary-211354236-13553648",
+        "photos": [
+          "photos/jewelry/vk-13553648.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно.\n\nРазмер: \n8mm 10mm 12mm"
+      },
+      {
+        "title": "Лабрет",
+        "price": "1 500 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-211354236-13553642",
+        "photos": [
+          "photos/jewelry/vk-13553642.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно.\n\nРазмер: \n8mm"
+      },
+      {
+        "title": "Лабреты фигурные",
+        "price": "1 500 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labrety-figurnye-211354236-13549937",
+        "photos": [
+          "photos/jewelry/vk-13549937.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно.\n\nПо наличию узнавайте в лс. \nРазмеры: 8mm"
+      },
+      {
+        "title": "Кольца Кликер",
+        "price": "800 ₽",
+        "category": "Кликеры",
+        "vkUrl": "https://vk.ru/market/product/koltsa-kliker-211354236-13549725",
+        "photos": [
+          "photos/jewelry/vk-13549725.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Кликер шипы",
+        "price": "1 500 ₽",
+        "category": "Кликеры",
+        "vkUrl": "https://vk.ru/market/product/kliker-shipy-211354236-13549724",
+        "photos": [
+          "photos/jewelry/vk-13549724.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Кликер сердце",
+        "price": "1 500 ₽",
+        "category": "Кликеры",
+        "vkUrl": "https://vk.ru/market/product/kliker-serdtse-211354236-13549722",
+        "photos": [
+          "photos/jewelry/vk-13549722.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно.\n\nРазмер: \n10/12 mm \nКоличество: \n3шт"
+      },
+      {
+        "title": "Лабрет",
+        "price": "800 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-211354236-13549721",
+        "photos": [
+          "photos/jewelry/vk-13549721.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно."
+      },
+      {
+        "title": "Циркуляр",
+        "price": "800 ₽",
+        "category": "Циркуляры",
+        "vkUrl": "https://vk.ru/market/product/tsirkulyar-211354236-13549701",
+        "photos": [
+          "photos/jewelry/vk-13549701.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно.\n\nРазмеры: \n10/12 mm"
+      },
+      {
+        "title": "Штанги",
+        "price": "1 500 ₽",
+        "category": "Штанги",
+        "vkUrl": "https://vk.ru/market/product/shtangi-211354236-13549692",
+        "photos": [
+          "photos/jewelry/vk-13549692.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно.\n1000р до 18mm  обычные далее 1500р\nРазмер штанг 14-38mm"
+      },
+      {
+        "title": "Бананы",
+        "price": "800 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/banany-211354236-13549691",
+        "photos": [
+          "photos/jewelry/vk-13549691.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно.\n\nРазмеры: \n0,6/0,8/10 mm \nКоличество: \n25шт"
+      },
+      {
+        "title": "Штанга",
+        "price": "1 500 ₽",
+        "category": "Штанги",
+        "vkUrl": "https://vk.ru/market/product/shtanga-211354236-13549291",
+        "photos": [
+          "photos/jewelry/vk-13549291.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно. \n\nРазмер: \n12 mm \nКоличество: \n4шт"
+      },
+      {
+        "title": "Бананы для пупка",
+        "price": "2 000 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/banany-dlya-pupka-211354236-13549270",
+        "photos": [
+          "photos/jewelry/vk-13549270.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно. \n\nРазмеры: \n10mm \nКоличество: \n2шт"
+      },
+      {
+        "title": "Лабрет/ искушение",
+        "price": "2 500 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-iskushenie-211354236-13549251",
+        "photos": [
+          "photos/jewelry/vk-13549251.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно. \n\nКамень: опал и фианиты \nРазмеры: \n0,8mm \nКоличество: \n2шт"
+      },
+      {
+        "title": "Бананы для пупка/ бабочки",
+        "price": "2 500 ₽",
+        "category": "Для пупка",
+        "vkUrl": "https://vk.ru/market/product/banany-dlya-pupka-babochki-211354236-13549239",
+        "photos": [
+          "photos/jewelry/vk-13549239.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно. \n\nРазмеры: \n14mm \nКоличество: \n4шт"
+      },
+      {
+        "title": "Лабрет/ Лиственная россыпь",
+        "price": "1 500 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-listvennaya-rossyp-211354236-13549224",
+        "photos": [
+          "photos/jewelry/vk-13549224.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно. \n\nРазмеры: \n0,6 mm- 0,8 mm \nКоличество:  \n6шт"
+      },
+      {
+        "title": "Лабрет/ ICONIC",
+        "price": "2 500 ₽",
+        "category": "Лабреты",
+        "vkUrl": "https://vk.ru/market/product/labret-iconic-211354236-13549216",
+        "photos": [
+          "photos/jewelry/vk-13549216.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно. \n\nРазмеры: \n0,8 mm  10 mm\nКоличество: \n7шт"
+      },
+      {
+        "title": "Кольцо Кликер/ ICONOC",
+        "price": "2 500 ₽",
+        "category": "Кликеры",
+        "vkUrl": "https://vk.ru/market/product/koltso-kliker-iconoc-211354236-13549210",
+        "photos": [
+          "photos/jewelry/vk-13549210.jpg"
+        ],
+        "description": "Имплантационный титан. Используем исключительно сертифицированные украшения. Обрабатываем и стерилизуем самостоятельно. \n\nРазмеры: \n0.8 mm \n\nВ наличии: 4шт"
+      }
+    ]
+  },
+  "mastersLayout": "booking-cards",
+  "masters": [
+    {
+      "name": "Елизавета",
+      "role": "Топ-мастер",
+      "photo": "photos/master-elizaveta.jpg",
+      "direction": "tattoo"
+    },
+    {
+      "name": "Филипп",
+      "role": "Мастер татуировки",
+      "photo": "photos/master-filipp.jpg",
+      "direction": "tattoo"
+    },
+    {
+      "name": "Анастасия",
+      "role": "Мастер по пирсингу",
+      "photo": "photos/master-anastasia.jpg",
+      "direction": "piercing"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Заявка",
+      "text": "Оставляете заявку или пишете в мессенджер. Можно приложить референсы."
+    },
+    {
+      "title": "Эскиз",
+      "text": "Мастер рисует эскиз под вас — без банальщины."
+    },
+    {
+      "title": "Сеанс",
+      "text": "Стерильные одноразовые инструменты, мастер следит за самочувствием."
+    },
+    {
+      "title": "Уход",
+      "text": "Подробно расскажем, как ухаживать за тату или проколом."
+    }
+  ],
+  "stepsBySection": {
+    "piercing": [
+      {
+        "title": "Заявка",
+        "text": "Оставляете заявку или пишете в мессенджер — помогаем выбрать прокол и удобное время."
+      },
+      {
+        "title": "Подбор украшения",
+        "text": "Выбираете базовое титановое украшение или накрутку из нашего каталога."
+      },
+      {
+        "title": "Процедура",
+        "text": "Стерильный инструмент, одноразовые иглы и быстрый аккуратный прокол."
+      },
+      {
+        "title": "Заживление",
+        "text": "Даем подробную памятку по уходу и остаемся на связи до полного заживления."
+      }
+    ],
+    "training": [
+      {
+        "title": "Заявка",
+        "text": "Оставляете заявку на курс — связываемся и подбираем удобный график занятий."
+      },
+      {
+        "title": "Теория и база",
+        "text": "Разбираем анатомию, стерильность, оборудование и постановку руки."
+      },
+      {
+        "title": "Практика",
+        "text": "Отрабатываем навыки сначала на искусственной коже, затем на моделях под контролем мастера."
+      },
+      {
+        "title": "Сертификат",
+        "text": "Выдаем именной сертификат студии и помогаем собрать стартовый набор."
+      }
+    ]
+  },
+  "certificates": [
+    3500,
+    5000,
+    10000
+  ],
+  "certificatesBySection": {
+    "piercing": {
+      "subject": "пирсинг",
+      "description": "Подарок на прокол или украшения для пирсинга в Ve4Nost.",
+      "amounts": [
+        1500,
+        2000,
+        3000
+      ]
+    },
+    "tattoo": {
+      "subject": "тату",
+      "description": "Подарите сертификат на татуировку в Ve4Nost. Получатель обсудит эскиз с мастером.",
+      "amounts": [
+        3500,
+        5000,
+        10000
+      ]
+    },
+    "training": {
+      "subject": "обучение",
+      "description": "Подарочный сертификат на прохождение курса в студии Ve4Nost.",
+      "amounts": [
+        5000,
+        10000,
+        15000
+      ]
+    }
+  },
+  "rating": {
+    "value": "5,0",
+    "count": "91 оценка",
+    "source": "2ГИС"
+  },
+  "reviews": [
+    {
+      "name": "Соня",
+      "work": "Первая тату у мастера Лизы",
+      "text": "Очень переживала, но Лиза — настоящий профессионал. Работала аккуратно, следила за моим состоянием. Результат превзошёл все ожидания!",
+      "source": "2ГИС"
+    },
+    {
+      "name": "Екатерина",
+      "work": "Тату у мастера Елизаветы",
+      "text": "Делала тату впервые, всё прошло идеально. Атмосфера уютная и чистая, стерильность на высоте. Мастер учёл все пожелания.",
+      "source": "2ГИС"
+    },
+    {
+      "name": "Екатерина",
+      "work": "Тату",
+      "text": "Наконец-то не нужно ехать в другой район за качественным тату! Набили быстро, цена очень приятная.",
+      "source": "2ГИС"
+    },
+    {
+      "name": "Алексей",
+      "work": "Тату у Лизы",
+      "text": "Прихожу уже несколько раз — очень атмосферно и чисто. Мастер очень аккуратно работает. Рекомендую Лизу!",
+      "source": "2ГИС"
+    },
+    {
+      "name": "Юлия",
+      "work": "Пирсинг у Доминики",
+      "text": "Всё очень качественно и стерильно, я довольна, спасибо!",
+      "source": "2ГИС"
+    },
+    {
+      "name": "Данил",
+      "work": "Прокол мочки у Анастасии",
+      "text": "Мастер всё объяснила и аккуратно сделала. Подобрали красивое украшение, цены отличные.",
+      "source": "2ГИС"
+    },
+    {
+      "name": "Марта",
+      "work": "Пирсинг носа",
+      "text": "Всё стерильно, сделали аккуратно, красиво и без боли. Украшение приобрела у них же. Уже всё зажило.",
+      "source": "2ГИС"
+    },
+    {
+      "name": "Игорь",
+      "work": "Тату у мастера Алексея",
+      "text": "Отличная студия, мастера профессионалы своего дела. Отдельное спасибо мастеру Алексею.",
+      "source": "2ГИС"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Можно ли сделать первую татуировку, если страшно?",
+      "a": "Да, к нам часто приходят на первую тату. Мастер всё объяснит до сеанса и будет следить за самочувствием."
+    },
+    {
+      "q": "Сколько заживает тату?",
+      "a": "Верхний слой кожи обычно заживает за 2–3 недели, полностью за 1–2 месяца. Расскажем, как ухаживать."
+    },
+    {
+      "q": "Есть обучение на тату-мастера?",
+      "a": "Да. Основные курсы стоят от 30 000 до 110 000 ₽, повышение квалификации — от 15 000 ₽. Программы и цены собраны во вкладке «Обучение»."
+    },
+    {
+      "q": "Больно ли делать прокол?",
+      "a": "Шкала боли от 1 (почти не чувствуется) до 10 (очень ощутимо). Срок — среднее время полного заживления при правильном уходе.",
+      "painRows": [
+        [
+          "Мочка уха",
+          2,
+          "4–6 недель"
+        ],
+        [
+          "Нострил",
+          4,
+          "2–4 месяца"
+        ],
+        [
+          "Бровь",
+          4,
+          "8–12 недель"
+        ],
+        [
+          "Хеликс / Флэт",
+          4,
+          "3–6 месяцев"
+        ],
+        [
+          "Пупок",
+          4,
+          "6–9 месяцев"
+        ],
+        [
+          "Септум",
+          5,
+          "2–3 месяца"
+        ],
+        [
+          "Бридж",
+          5,
+          "8–12 недель"
+        ],
+        [
+          "Мадонна",
+          5,
+          "2–3 месяца"
+        ],
+        [
+          "Лабрет",
+          5,
+          "6–10 недель"
+        ],
+        [
+          "Трагус / Конч",
+          5,
+          "4–6 месяцев"
+        ],
+        [
+          "Медуза",
+          6,
+          "2–3 месяца"
+        ],
+        [
+          "Вертикальный лабрет",
+          6,
+          "2–3 месяца"
+        ]
+      ]
+    },
+    {
+      "q": "Сколько стоит коворкинг для мастеров?",
+      "a": "От 2 500 до 6 000 ₽. Подробности уточнит администратор."
+    },
+    {
+      "q": "Есть противопоказания?",
+      "a": "Есть. Если сомневаетесь, проконсультируйтесь с врачом до записи."
+    }
+  ],
+  "address": "Колокольная ул., 31а, 4 этаж",
+  "hours": "Круглосуточно, по предварительной записи",
+  "slots": [
+    "10:00",
+    "13:00",
+    "16:00",
+    "19:00"
+  ],
+  "daysOff": [],
+  "phone": "",
+  "whatsapp": "",
+  "telegram": "ve4nostekb",
+  "vk": "ve4nosttattoo",
+  "max": "https://max.ru/u/f9LHodD0cOIHs4HIqXbFTIHznDvufHGww7HXl_ZNirtbMRPdgzATwu_-HIo",
+  "leadFunction": "send-lead",
+  "policyUrl": "privacy.html",
+  "operator": "",
+  "email": "monstrikmavler@mail.ru",
+  "mapUrl": "https://yandex.ru/maps/org/vechnost/208684540841/",
+  "portfolio": [
+    {
+      "style": "Лиза",
+      "title": "",
+      "glyph": "eye",
+      "src": "photos/lisa/01.jpg",
+      "direction": "tattoo"
+    },
+    {
+      "style": "Лиза",
+      "title": "",
+      "glyph": "rose",
+      "src": "photos/lisa/02.jpg",
+      "direction": "tattoo"
+    },
+    {
+      "style": "Лиза",
+      "title": "",
+      "glyph": "snake",
+      "src": "photos/lisa/03.jpg",
+      "direction": "tattoo"
+    },
+    {
+      "style": "Лиза",
+      "title": "",
+      "glyph": "dagger",
+      "src": "photos/lisa/04.jpg",
+      "direction": "tattoo"
+    },
+    {
+      "style": "Лиза",
+      "title": "",
+      "glyph": "star",
+      "src": "photos/lisa/06.jpg",
+      "direction": "tattoo"
+    },
+    {
+      "style": "Лиза",
+      "title": "",
+      "glyph": "moon",
+      "src": "photos/lisa/07.jpg",
+      "direction": "tattoo"
+    },
+    {
+      "style": "Лиза",
+      "title": "",
+      "glyph": "eye",
+      "src": "photos/lisa/09.jpg",
+      "direction": "tattoo"
+    },
+    {
+      "style": "Лиза",
+      "title": "",
+      "glyph": "rose",
+      "src": "photos/lisa/10.jpg",
+      "direction": "tattoo"
+    },
+    {
+      "style": "Лиза",
+      "title": "",
+      "glyph": "snake",
+      "src": "photos/lisa/11.jpg",
+      "direction": "tattoo"
+    },
+    {
+      "style": "Лиза",
+      "title": "",
+      "glyph": "dagger",
+      "src": "photos/lisa/12.jpg",
+      "direction": "tattoo"
+    },
+    {
+      "style": "Лиза",
+      "title": "",
+      "glyph": "star",
+      "src": "photos/lisa/13.jpg",
+      "direction": "tattoo"
+    },
+    {
+      "style": "Лиза",
+      "title": "",
+      "glyph": "moon",
+      "src": "photos/lisa/14.jpg",
+      "direction": "tattoo"
+    },
+    {
+      "style": "Пирсинг",
+      "title": "",
+      "glyph": "eye",
+      "src": "photos/piercing/01.jpg",
+      "direction": "piercing"
+    },
+    {
+      "style": "Пирсинг",
+      "title": "",
+      "glyph": "rose",
+      "src": "photos/piercing/02.jpg",
+      "direction": "piercing"
+    },
+    {
+      "style": "Пирсинг",
+      "title": "",
+      "glyph": "snake",
+      "src": "photos/piercing/03.jpg",
+      "direction": "piercing"
+    },
+    {
+      "style": "Пирсинг",
+      "title": "",
+      "glyph": "dagger",
+      "src": "photos/piercing/04.jpg",
+      "direction": "piercing"
+    },
+    {
+      "style": "Пирсинг",
+      "title": "",
+      "glyph": "star",
+      "src": "photos/piercing/05.jpg",
+      "direction": "piercing"
+    },
+    {
+      "style": "Пирсинг",
+      "title": "",
+      "glyph": "moon",
+      "src": "photos/piercing/06.jpg",
+      "direction": "piercing"
+    },
+    {
+      "style": "Пирсинг",
+      "title": "",
+      "glyph": "eye",
+      "src": "photos/piercing/07.jpg",
+      "direction": "piercing"
+    },
+    {
+      "style": "Пирсинг",
+      "title": "",
+      "glyph": "rose",
+      "src": "photos/piercing/08.jpg",
+      "direction": "piercing"
+    },
+    {
+      "style": "Пирсинг",
+      "title": "",
+      "glyph": "snake",
+      "src": "photos/piercing/10.jpg",
+      "direction": "piercing"
+    }
+  ],
+  "splashBg": "#003331"
+};
+/* ============================================================ */
+
+const GLYPHS = {
+  rose: '<circle cx="50" cy="38" r="17"/><path d="M38 36c4-9 19-9 23 1M44 42c3-6 11-6 13 1M50 55v38M50 74c-9-7-18-5-22 2 9 3 16 2 22-2M50 66c9-7 18-5 22 2-9 3-16 2-22-2"/>',
+  dagger: '<path d="M50 6 57 62H43Z"/><path d="M50 14v44M34 62h32M46 62v20h8V62"/><circle cx="50" cy="88" r="5"/>',
+  moon: '<path d="M64 14a36 36 0 1 0 0 72 29 29 0 1 1 0-72z"/><path d="M76 30v8M72 34h8M82 58v6M79 61h6"/>',
+  eye: '<path d="M10 52c16-20 64-20 80 0-16 20-64 20-80 0z"/><circle cx="50" cy="52" r="11"/><circle cx="50" cy="52" r="3"/><path d="M50 22V10M32 27l-6-9M68 27l6-9M18 36l-8-6M82 36l8-6"/>',
+  snake: '<path d="M26 88c-14-12 0-26 16-21s30 0 24-16-28-9-26-25 24-18 32-9"/><path d="M72 17l8-3-2 8"/><circle cx="70" cy="22" r="2"/>',
+  star: '<path d="M50 8 61 38h32L67 57l10 31-27-19-27 19 10-31L7 38h32Z"/><circle cx="50" cy="50" r="7"/>'
+};
+const glyph = name => `<svg class="glyph" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${GLYPHS[name] || GLYPHS.star}</svg>`;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const brandText = value => CLIENT.accentBrandFour ? esc(value).replace(/4/g, '<span class="accent-4">4</span>') : esc(value);
+const rub = n => n.toLocaleString("ru-RU") + " ₽";
+const styles = ["Все", ...new Set(CLIENT.portfolio.map(p => p.style))];
+const page = () => desktop.matches ? 24 : 15;
+// cells a run of k tiles takes; rows are full only when this divides by the column count.
+// Phone: each full group of 5 starts with a tall tile (5 tiles = 2 rows of 3).
+// Desktop: each full block of 8 has tall tiles at both edges (8 tiles = 2 rows of 5).
+// Leftover tiles stay small, so they fill rows on their own (3 on phone, 5 on desktop).
+const desktop = matchMedia("(min-width: 960px)");
+const cols = () => desktop.matches ? 5 : 3;
+const group = () => desktop.matches ? 8 : 5;
+const cells = k => Math.floor(k / group()) * (desktop.matches ? 10 : 6) + k % group();
+const tall = (i, count) => {
+  const g = group(), full = i - i % g + g <= count;
+  if (!full) return "";
+  if (desktop.matches) return i % g === 0 ? " tl" : i % g === 4 ? " tr" : "";
+  return i % g === 0 ? " tall" : "";
+};
+// too few works for a single full row — show them all rather than nothing
+const evenCount = n => { let k = n; while (k > 0 && cells(k) % cols()) k--; return k || n; };
+// desktop masters: full rows of 4 (4, 8) stay a grid; otherwise a row with arrows, so nobody sits alone in the last row
+const manyMasters = !CLIENT.mastersTextOnly && (CLIENT.masters?.length || 0) > 4 && CLIENT.masters.length % 4 !== 0;
+const bookingCards = CLIENT.mastersLayout === "booking-cards";
+// a hero wider than tall (VK cover) sits full width above the text on desktop
+const bannerHero = CLIENT.heroDesktop === "banner";
+const wideHero = !bannerHero && (CLIENT.heroDesktop === "cinema" || (([w, h]) => w / h > 1.2)((CLIENT.heroAspectDesktop || CLIENT.heroAspect || "4/5").split("/").map(Number)));
+const alignedHero = CLIENT.heroDesktop === "aligned";
+const heroWordmark = CLIENT.heroWordmark;
+const heroBookButton = `<button class="btn wide" data-open="book">${esc(CLIENT.bookCta || "Записаться на консультацию")}</button>`;
+const ICON = {
+  home: '<path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/>',
+  grid: '<path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/>',
+  training: '<path d="M3 5h5a4 4 0 0 1 4 4v11a4 4 0 0 0-4-4H3zm18 0h-5a4 4 0 0 0-4 4v11a4 4 0 0 1 4-4h5z"/>',
+  piercing: '<path d="M4 9l3-4h10l3 4-8 11zM4 9h16M9 9l3 11 3-11M9 9l2-4m4 4-2-4"/>',
+  pin: '<path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>',
+  prev: '<path d="M15 5l-7 7 7 7"/>',
+  next: '<path d="M9 5l7 7-7 7"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7"/>',
+  phone: '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>',
+  tg: '<path d="M21 4 3 11.2l5.6 1.9L19 6.5l-8.4 8.1.3 5.4 3-3.6 4.6 3.4z"/>',
+  wa: '<path d="M4 20l1.3-4.1A8.5 8.5 0 1 1 8.4 19L4 20z"/><path d="M9 8.6c-.4 3 3.2 6.6 6.3 6.4l.9-1.6-2-1.1-1 .9c-1-.5-2-1.5-2.5-2.5l.9-1-1-2.1z"/>',
+  vk: '<path d="M3 7h3.2c.5 2.8 1.8 5 3.3 5.6V7h3v3.3c1.4-.2 2.8-1.7 3.3-3.3H19c-.4 2-1.9 3.7-3 4.4 1.2.6 2.9 2.1 3.5 4.6h-3.3c-.6-1.6-1.9-2.8-3.7-3V16h-.5C7 16 3.6 13 3 7z"/>',
+  max: '<path d="M12 3.5a8.5 8.5 0 1 1-4.6 15.6L4 20.5l1.4-3.4A8.5 8.5 0 0 1 12 3.5z"/><path d="M8.5 14.5v-5l3.5 3.5 3.5-3.5v5"/>'
+};
+const icon = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[n]}</svg>`;
+// photo on top of the placeholder; a missing file falls back once, then removes itself and the placeholder shows
+const photo = (src, alt, fallback = "") => src ? `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" data-fallback="${esc(fallback)}" onerror="if (this.dataset.fallback) { this.src = this.dataset.fallback; this.dataset.fallback = ''; } else this.remove()">` : "";
+const contacts = [
+  CLIENT.vk && { key: "vk", label: "ВКонтакте", href: `https://vk.com/${CLIENT.vk}` },
+  CLIENT.telegram && { key: "tg", label: "Telegram", href: `https://t.me/${CLIENT.telegram}` },
+  CLIENT.whatsapp && { key: "wa", label: "WhatsApp", href: `https://wa.me/${CLIENT.whatsapp}` },
+  CLIENT.max && { key: "max", label: "MAX", href: CLIENT.max },
+  CLIENT.phone && { key: "phone", label: "Позвонить", href: `tel:${CLIENT.phone.replace(/[^\d+]/g, "")}` }
+].filter(Boolean);
+const ext = c => c.key === "phone" ? "" : ` target="_blank" rel="noopener"`;
+const opts = (group, list, selected = 0) => `<div class="opts amounts" role="group">${list.map((v, i) =>
+  `<button type="button" class="chip" data-opt="${group}" data-val="${esc(v)}" aria-pressed="${i === selected}">${esc(v)}</button>`).join("")}</div>`;
+const picked = group => document.querySelector(`[data-opt="${group}"][aria-pressed="true"]`)?.dataset.val || "";
+const piercing = CLIENT.piercing;
+const serviceTabs = Boolean(CLIENT.serviceTabs && piercing);
+const trainingPrograms = serviceTabs ? CLIENT.trainingPrograms || [] : [];
+const hasTraining = trainingPrograms.length > 0;
+const trainingCategories = [["tattoo", "Обучение тату"], ["piercing", "Обучение пирсингу"]];
+const serviceLabels = { piercing: "Пирсинг", tattoo: "Тату", ...(hasTraining ? { training: "Обучение" } : {}) };
+const bookingLabels = { ...serviceLabels, ...(hasTraining ? { certificate: "Сертификат" } : {}) };
+const servicesByHash = { "#piercing": "piercing", "#piercing-prices": "piercing", "#jewelry": "piercing", "#piercing-works": "piercing",
+  "#tattoo": "tattoo", "#works": "tattoo", "#prices": "tattoo", ...(hasTraining ? { "#training": "training" } : {}) };
+let activeService = servicesByHash[location.hash] || "piercing";
+const jewelryPage = 12;
+let jewelry = [];
+let baseJewelry = piercing?.items || [];
+let remoteJewelry = [];
+let jewelryCategory = "";
+let jewelryLimit = jewelryPage;
+
+function mergeContentItems(baseline, rows, makeItem) {
+  const start = [], end = [];
+  for (const row of rows) (row.position === "end" ? end : start).push(makeItem(row));
+  return [...start, ...baseline, ...end.reverse()];
+}
+
+function renderMergedJewelry() {
+  setJewelry(mergeContentItems(baseJewelry, remoteJewelry, row => ({
+    title: row.title, category: row.category, description: row.description,
+    price: row.price == null ? "" : rub(Number(row.price)), photos: [row.image_url]
+  })));
+}
+
+function setJewelry(items) {
+  if (!Array.isArray(items)) return;
+  jewelry = items.flatMap(item => {
+    if (typeof item?.title !== "string" || !item.title.trim() || !Array.isArray(item.photos)) return [];
+    const photos = item.photos.filter(src => typeof src === "string" &&
+      (/^photos\/jewelry\/[\w-]+\.(jpe?g|png|webp)$/i.test(src) || (typeof publicMediaUrl === "function" && publicMediaUrl(src))));
+    const vkUrl = typeof item.vkUrl === "string" && /^https:\/\/vk\.(ru|com)\/market\/product\/[\w-]+$/i.test(item.vkUrl) ? item.vkUrl : "";
+    const category = typeof item.category === "string" ? item.category.trim() : "";
+    return photos.length ? [{ ...item, photos, vkUrl, category }] : [];
+  });
+  const empty = document.getElementById("jewelry-empty");
+  const search = document.getElementById("jewelry-search");
+  const filters = document.getElementById("jewelry-filters");
+  const categories = [...new Set(jewelry.map(item => item.category).filter(Boolean))];
+  if (!categories.includes(jewelryCategory)) jewelryCategory = "";
+  empty.hidden = jewelry.length > 0;
+  search.hidden = jewelry.length < 9;
+  filters.hidden = categories.length < 2;
+  filters.innerHTML = ["", ...categories].map(category => `<button class="chip" type="button" data-jewelry-category="${esc(category)}" aria-pressed="${category === jewelryCategory}">${esc(category || "Все")}</button>`).join("");
+  search.oninput = () => {
+    jewelryLimit = jewelryPage;
+    renderJewelry();
+  };
+  renderJewelry();
+}
+
+function renderJewelry() {
+  const search = document.getElementById("jewelry-search");
+  const query = search.hidden ? "" : search.querySelector("input").value.trim().toLocaleLowerCase("ru");
+  const matches = jewelry.map((item, index) => ({ item, index })).filter(({ item }) =>
+    (!jewelryCategory || item.category === jewelryCategory) &&
+    `${item.title} ${item.category || ""} ${item.description || ""}`.toLocaleLowerCase("ru").includes(query));
+  document.getElementById("jewelry-grid").innerHTML = matches.slice(0, jewelryLimit).map(({ item, index }) =>
+    `<button class="jewelry-card" type="button" data-jewelry="${index}">
+      <span class="jewelry-photo">${photo(item.photos[0], "")}</span>
+      <span class="jewelry-card-body"><b>${esc(item.title)}</b><span class="jewelry-price">${esc(item.price || "Уточнить цену")}</span></span>
+    </button>`).join("");
+  const more = document.getElementById("jewelry-more");
+  more.hidden = matches.length <= jewelryLimit;
+  more.textContent = `Показать ещё ${Math.min(jewelryPage, matches.length - jewelryLimit)}`;
+  document.getElementById("jewelry-status").textContent = jewelry.length && !matches.length ? "Ничего не найдено. Попробуйте другое название или категорию." : "";
+}
+
+const root = document.getElementById("root");
+root.dataset.accent = CLIENT.accent;
+if (serviceTabs) document.body.classList.add("service-tabs");
+if (CLIENT.fullWidthHeader) root.classList.add("full-width-header");
+if (CLIENT.palette) document.documentElement.dataset.palette = CLIENT.palette;
+if (CLIENT.accentColor) root.style.setProperty("--accent", CLIENT.accentColor);  // точный цвет из логотипа студии
+if (CLIENT.accentInk) root.style.setProperty("--accent-ink", CLIENT.accentInk);
+const launchedAsApp = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+if (launchedAsApp) {
+  root.insertAdjacentHTML("beforebegin", `<div id="splash" style="background:${esc(CLIENT.splashBg || "#0b0a0a")}">
+    ${CLIENT.logo ? `<img src="${esc(CLIENT.logo)}" alt="">` : ""}<b>${esc(CLIENT.studio)}</b><i></i></div>`);
+}
+let filter = "Все";
+let limit = page();
+const certificateDetails = () => CLIENT.certificatesBySection?.[activeService] || {
+  subject: CLIENT.certWord || "тату",
+  description: "Электронный или на плотной бумаге. Действует 6 месяцев, можно потратить на любую работу.",
+  amounts: CLIENT.certificates
+};
+let certAmount = certificateDetails().amounts[0];
+let portfolio = CLIENT.portfolio.map((work, i) => ({ ...work, i }));
+const serviceWorks = () => serviceTabs ? portfolio.filter(work => work.direction === activeService) : portfolio;
+const shown = () => serviceWorks().filter(work => filter === "Все" || work.style === filter);
+
+function renderGrid() {
+  const list = shown();
+  // trim to a count that fills whole rows; with fewer than 3 photos show them all
+  const count = serviceTabs || list.length < 3 ? Math.min(limit, list.length) : evenCount(Math.min(limit, list.length));
+  document.getElementById("works-count").textContent = `${serviceWorks().length} в портфолио`;
+  document.getElementById("grid").innerHTML = list.slice(0, count).map((p, i) => `<button class="tile${tall(i, count)}" data-work="${p.i}" aria-label="Открыть работу ${p.i + 1}">
+      ${glyph(p.glyph || "star")}<span class="cap">${esc(p.style)}</span>${photo(p.src, p.title || p.style)}
+    </button>`).join("");
+  const more = document.getElementById("more");
+  const rest = (serviceTabs ? list.length : evenCount(list.length)) - count;
+  more.hidden = rest <= 0;
+  more.textContent = `Показать ещё ${Math.min(page(), rest)} из ${rest}`;
+}
+
+function bindTabKeyboard(tablist, tabs) {
+  tablist.addEventListener("keydown", event => {
+    const index = tabs.indexOf(event.target);
+    if (index < 0) return;
+    const targets = { ArrowLeft: (index + tabs.length - 1) % tabs.length,
+      ArrowRight: (index + 1) % tabs.length, Home: 0, End: tabs.length - 1 };
+    if (!Object.hasOwn(targets, event.key)) return;
+    event.preventDefault();
+    const tab = tabs[targets[event.key]];
+    tab.click();
+    tab.focus({ preventScroll: true });
+  });
+}
+
+function bindTrainingTabs() {
+  const tablist = document.querySelector(".training-tablist");
+  const tabs = [...tablist.querySelectorAll(".training-tab")];
+  for (const tab of tabs) tab.addEventListener("click", () => {
+    for (const option of tabs) {
+      const selected = option === tab;
+      option.setAttribute("aria-selected", selected);
+      option.tabIndex = selected ? 0 : -1;
+      document.getElementById(option.getAttribute("aria-controls")).hidden = !selected;
+    }
+  });
+  bindTabKeyboard(tablist, tabs);
+}
+
+function bindServiceTabs() {
+  const tablist = document.querySelector(".service-tablist");
+  const tabs = [...tablist.querySelectorAll("[data-service-tab]")];
+  const works = document.getElementById("works");
+  const worksLink = root.querySelector('.top-links [data-service-anchor="works"]');
+  const pricesLink = root.querySelector('.top-links [data-service-anchor="prices"]');
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+
+  function updateMenuAnchors() {
+    const isPiercing = activeService === "piercing";
+    worksLink?.setAttribute("href", isPiercing ? "#piercing-works" : "#works");
+    pricesLink?.setAttribute("href", isPiercing ? "#piercing-prices" : "#prices");
+  }
+
+  function activate(direction) {
+    if (activeService === direction) return;
+    activeService = direction;
+    for (const tab of tabs) {
+      const selected = tab.dataset.serviceTab === direction;
+      tab.setAttribute("aria-selected", selected);
+      tab.tabIndex = selected ? 0 : -1;
+      document.getElementById(tab.getAttribute("aria-controls")).hidden = !selected;
+    }
+    document.getElementById(direction).append(works);
+    works.hidden = direction === "training";
+    certAmount = certificateDetails().amounts[0];
+    document.getElementById("certificate-card").innerHTML = certificateContent();
+    if (CLIENT.stepsBySection) document.getElementById("service-steps").innerHTML = stepsContent();
+    updateMenuAnchors();
+    limit = page();
+    renderGrid();
+  }
+
+  function scrollToSection(hash) {
+    const behavior = reducedMotion.matches ? "auto" : "smooth";
+    if (hash === "#home") {
+      window.scrollTo({ top: 0, behavior });
+    } else {
+      const id = { "#piercing": "service-sections", "#tattoo": "service-sections", "#training": "service-sections", "#piercing-works": "works" }[hash] || hash.slice(1);
+      document.getElementById(id)?.scrollIntoView({ block: "start", behavior });
+    }
+  }
+
+  function setHash(hash) {
+    if (hash !== location.hash) history.pushState(null, "", hash);
+  }
+
+  updateMenuAnchors();
+  for (const tab of tabs) tab.addEventListener("click", () => {
+    activate(tab.dataset.serviceTab);
+    setHash(`#${tab.dataset.serviceTab}`);
+  });
+  bindTabKeyboard(tablist, tabs);
+  for (const link of root.querySelectorAll('.top a[href^="#"], .nav a[href^="#"]')) {
+    link.addEventListener("click", event => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const hash = link.hash;
+      const direction = Object.hasOwn(serviceLabels, hash.slice(1)) ? hash.slice(1) : "";
+      if (!direction && !link.hasAttribute("data-service-anchor") && hash !== "#home" && hash !== "#contacts") return;
+      event.preventDefault();
+      if (direction) activate(direction);
+      setHash(hash);
+      scrollToSection(hash);
+    });
+  }
+  window.addEventListener("hashchange", () => {
+    const direction = servicesByHash[location.hash];
+    if (direction) {
+      activate(direction);
+      scrollToSection(location.hash);
+    } else if (!location.hash) {
+      activate("piercing");
+    }
+  });
+  if (servicesByHash[location.hash]) requestAnimationFrame(() => scrollToSection(location.hash));
+}
+
+const jewelryContent = `
+    <label class="field" id="jewelry-search" hidden><span class="lbl">Поиск украшений</span><input type="search" placeholder="Например, кликер"></label>
+    <div class="chips" id="jewelry-filters" role="group" aria-label="Виды украшений" hidden></div>
+    <div class="jewelry-grid" id="jewelry-grid"></div>
+    <p class="note" id="jewelry-status" role="status"></p>
+    <button class="btn ghost wide" type="button" id="jewelry-more" hidden></button>
+    <div class="jewelry-empty" id="jewelry-empty" hidden>
+      <p class="note">Посмотрите ассортимент студии в VK.</p>
+      <a class="btn ghost" href="${esc(piercing?.marketUrl || "")}" target="_blank" rel="noopener">Товары Ve4Nost в VK</a>
+    </div>`;
+
+const piercingSections = piercing ? `
+  <section id="${serviceTabs ? "piercing-prices" : "piercing"}">
+    <div class="h2"><h2>${serviceTabs ? "Цены на пирсинг" : "Пирсинг"}</h2></div>
+    ${serviceTabs ? "" : `<div class="piercing-actions">
+      <button class="btn" data-open="piercing">Записаться на пирсинг</button>
+      <a class="btn ghost" href="#jewelry">Смотреть украшения</a>
+    </div>`}
+    <div class="prices" aria-label="Цены на проколы">${piercing.services.map(service => `<div class="price piercing-service"><b>${esc(service.name)}</b><span class="p">${esc(service.price)}</span></div>`).join("")}</div>
+    ${serviceTabs ? '<button class="btn wide" data-open="book" data-direction="piercing">Записаться на пирсинг</button>'
+      : `<div class="h2 jewelry-heading" id="jewelry"><h2>Украшения</h2></div>${jewelryContent}`}
+  </section>
+  ${serviceTabs ? `<section id="jewelry"><div class="h2"><h2>Украшения</h2></div>${jewelryContent}</section>` : ""}` : "";
+
+const worksSection = `
+  <section id="works"${activeService === "training" ? " hidden" : ""}>
+    <div class="h2"><h2>Работы</h2><span id="works-count"></span></div>
+    ${!serviceTabs && styles.length > 2 ? `<div class="chips" role="group" aria-label="Раздел">${styles.map(s => `<button class="chip" data-style="${esc(s)}" aria-pressed="${s === filter}">${esc(s)}</button>`).join("")}</div>` : ""}
+    <div class="grid" id="grid"></div>
+    <button class="btn ghost wide" id="more" hidden></button>
+    ${CLIENT.worksNote ? `<p class="note">${esc(CLIENT.worksNote)}</p>` : ""}
+  </section>`;
+
+const pricesSection = `
+  <section id="prices">
+    <div class="h2"><h2>${esc(CLIENT.pricesTitle || "Цены")}</h2>${CLIENT.pricesNote ? `<span>${esc(CLIENT.pricesNote)}</span>` : ""}</div>
+    <div class="prices">${CLIENT.prices.map(p => `<div class="price"><b>${esc(p.name)}</b><span class="p">${esc(p.price)}</span><small>${esc(p.note)}</small></div>`).join("")}</div>
+    ${!serviceTabs && piercing ? '<a class="btn ghost wide" href="#piercing">Цены на пирсинг</a>' : ""}
+    ${CLIENT.priceFacts?.length ? `<div class="facts">${CLIENT.priceFacts.map(f => `<div class="fact">${esc(f)}</div>`).join("")}</div>` : ""}
+    <button class="btn wide"${serviceTabs ? ' data-open="estimate" data-direction="tattoo"' : ' data-open="book"'}>${esc(CLIENT.priceCta || "Рассчитать стоимость")}</button>
+  </section>`;
+
+function courseList(label, entries) {
+  return entries?.length ? `<h4>${label}</h4><ul>${entries.map(entry => `<li>${esc(entry)}</li>`).join("")}</ul>` : "";
+}
+
+function trainingCard(course, index) {
+  return `<article class="training-card">
+    <div class="course-heading">
+      ${course.badge ? `<span class="course-badge">${esc(course.badge)}</span>` : ""}
+      <h3>${esc(course.title)}</h3>
+      <strong class="course-price">${esc(course.price)}</strong>
+      ${course.installment ? `<span class="course-installment">Рассрочка · ${esc(course.installment)}</span>` : ""}
+    </div>
+    <p>${esc(course.description)}</p>
+    <details class="course-details">
+      <summary>Программа курса</summary>
+      ${courseList("Программа", course.program)}
+      ${courseList("Входит", course.includes)}
+      ${course.variants?.length ? `<h4>Варианты обучения</h4><ul>${course.variants.map(option =>
+        `<li>${esc(option.title)} <b>${esc(option.price)}</b></li>`).join("")}</ul>` : ""}
+    </details>
+    <button class="btn wide" type="button" data-open="course" data-course="${index}">Записаться на курс</button>
+  </article>`;
+}
+
+function trainingContent() {
+  return `<div class="training-tablist" role="tablist" aria-label="Направления обучения">
+    ${trainingCategories.map(([id, label], i) => `<button class="service-tab training-tab" type="button" id="training-tab-${id}" role="tab" aria-controls="training-category-${id}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${label}</button>`).join("")}
+  </div>
+  ${trainingCategories.map(([id], i) => `<div class="training-grid" id="training-category-${id}" role="tabpanel" aria-labelledby="training-tab-${id}"${i === 0 ? "" : " hidden"}>
+    ${trainingPrograms.map((course, index) => course.category === id ? trainingCard(course, index) : "").join("")}
+  </div>`).join("")}`;
+}
+
+function renderPainTable(rows) {
+  return `<table class="pain-table" aria-label="Боль и заживление после прокола">
+    <colgroup><col><col><col></colgroup>
+    <thead><tr><th scope="col">Прокол</th><th scope="col">Боль</th><th scope="col">Заживление</th></tr></thead>
+    <tbody>${rows.map(([name, pain, healing]) => `<tr>
+      <th scope="row">${esc(name)}</th>
+      <td><div class="pain-scale"><span>${esc(pain)}/10</span><span class="pain-dots" aria-hidden="true">${Array.from({ length: 10 }, (_, i) => i < pain ? '<span class="filled"></span>' : "<span></span>").join("")}</span></div></td>
+      <td>${esc(healing)}</td>
+    </tr>`).join("")}</tbody>
+  </table>`;
+}
+
+const directionsSection = serviceTabs ? `
+  <div class="service-sections" id="service-sections">
+    <div class="service-tablist${hasTraining ? " has-training" : ""}" role="tablist" aria-label="Направления">
+      ${Object.entries(serviceLabels).map(([direction, label]) => `<button class="service-tab" type="button" role="tab" id="tab-${direction}" data-service-tab="${direction}" aria-controls="${direction}" aria-selected="${direction === activeService}" tabindex="${direction === activeService ? 0 : -1}">${label}</button>`).join("")}
+    </div>
+    <div class="service-panel" id="piercing" role="tabpanel" aria-labelledby="tab-piercing" tabindex="0"${activeService === "piercing" ? "" : " hidden"}>
+      ${piercingSections}
+      ${activeService === "piercing" ? worksSection : ""}
+    </div>
+    <div class="service-panel" id="tattoo" role="tabpanel" aria-labelledby="tab-tattoo" tabindex="0"${activeService === "tattoo" ? "" : " hidden"}>
+      ${pricesSection}
+      ${activeService === "tattoo" ? worksSection : ""}
+    </div>
+    ${hasTraining ? `<div class="service-panel" id="training" role="tabpanel" aria-labelledby="tab-training" tabindex="0"${activeService === "training" ? "" : " hidden"}>
+      <section>
+        <div class="h2"><h2>Обучение в студии</h2></div>
+        ${trainingContent()}
+      </section>
+      ${activeService === "training" ? worksSection : ""}
+    </div>` : ""}
+  </div>` : piercingSections + worksSection + pricesSection;
+
+function stepsContent() {
+  const steps = (serviceTabs && CLIENT.stepsBySection?.[activeService]) || CLIENT.steps;
+  return steps.map(step => `<div class="step"><div><b>${esc(step.title)}</b><p>${esc(step.text)}</p></div></div>`).join("");
+}
+
+function certificateContent() {
+  const certificate = certificateDetails();
+  return `<div class="eyebrow">Подарок</div>
+    <h3>Сертификат<br>на <em>${esc(certificate.subject)}</em></h3>
+    <p>${esc(certificate.description)}</p>
+    <div class="amounts" role="group" aria-label="Номинал">${certificate.amounts.map(a => `<button class="chip" data-cert="${a}" aria-pressed="${a === certAmount}">${rub(a)}</button>`).join("")}</div>
+    <button class="btn ghost" data-open="cert">Оформить сертификат</button>`;
+}
+
+root.innerHTML = `
+<div class="app container">
+  <header class="top">
+    <a class="brand" href="#home">
+      <span class="mark">${CLIENT.logo ? `<img src="${esc(CLIENT.logo)}" alt="">` : esc(CLIENT.markText)}</span>
+      <b>${brandText(CLIENT.studio)}</b>
+    </a>
+    <nav class="top-links" aria-label="Разделы">
+      ${piercing ? `<a href="#piercing">Пирсинг</a>` : ""}
+      ${serviceTabs ? '<a href="#tattoo">Тату</a>' : ""}
+      ${hasTraining ? '<a href="#training">Обучение</a>' : serviceTabs ? `
+        <a href="#prices" data-service-anchor="prices">Цены</a>
+        <a href="#works" data-service-anchor="works">Работы</a>` : `
+        <a href="#works">Работы</a>
+        <a href="#prices">Цены</a>`}
+      ${!hasTraining && !CLIENT.hideMasters && CLIENT.masters?.length ? `<a href="#masters">Мастера</a>` : ""}
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+      <button class="btn" data-open="book">Записаться</button>
+    </nav>
+    <div class="socials">${contacts.map(c => `<a class="soc" href="${esc(c.href)}"${ext(c)} aria-label="${c.label}">${icon(c.key)}</a>`).join("")}</div>
+  </header>
+
+  <section class="hero${wideHero ? " wide" : ""}${CLIENT.heroDesktop === "cinema" ? " cinema" : ""}${alignedHero ? " aligned" : ""}${bannerHero ? " banner" : ""}" id="home">
+    <div class="hero-art" style="${CLIENT.heroAspect ? `--ar:${esc(CLIENT.heroAspect)};` : ""}${CLIENT.heroAspectDesktop ? `--ar-d:${esc(CLIENT.heroAspectDesktop)};` : ""}">
+      ${CLIENT.heroCollage?.length
+        ? `<div class="collage">${CLIENT.heroCollage.slice(0, 3).map(s => `<div>${photo(s, CLIENT.studio)}</div>`).join("")}</div>`
+        : `${glyph("snake")}<span class="ph">Здесь главное фото</span>${CLIENT.heroPhotoDesktop ? `<picture><source media="(min-width: 960px)" srcset="${esc(CLIENT.heroPhotoDesktop)}">` : ""}${photo(CLIENT.heroPhoto || CLIENT.portfolio[0]?.src, CLIENT.heroAlt || CLIENT.studio, CLIENT.portfolio[0]?.src)}${CLIENT.heroPhotoDesktop ? "</picture>" : ""}`}
+      ${CLIENT.signature ? `<span class="sig">${esc(CLIENT.signature)}</span>` : ""}
+      ${CLIENT.showColorPicker ? `<div class="swatches" role="group" aria-label="Цвет акцента"><span>Цвет</span>
+        ${[["red", "#e3262e"], ["orange", "#ff6a13"], ["gold", "#d6a54f"], ["mono", "#ece7e2"], ["teal", "#2cc5c3"]].map(([k, c]) =>
+          `<button class="sw" style="background:${c}" data-accent="${k}" aria-label="${k}" aria-pressed="${k === CLIENT.accent}"></button>`).join("")}
+      </div>` : ""}
+    </div>
+    ${alignedHero || bannerHero ? '<div class="hero-copy">' : ""}
+    <div>
+      <div class="eyebrow">${esc(CLIENT.eyebrow)}</div>
+      ${heroWordmark ? `<h1 class="hero-wordmark"><img src="${esc(heroWordmark.src)}" alt="${esc(CLIENT.studio)}" width="${esc(heroWordmark.width)}" height="${esc(heroWordmark.height)}" fetchpriority="high"></h1>`
+        : `<h1>${brandText(CLIENT.masterFirst)}<br><em>${brandText(CLIENT.masterLast)}</em></h1>`}
+      ${wideHero ? `<button class="btn hero-cta" data-open="book">${esc(CLIENT.bookCta || "Записаться на консультацию")}</button>` : ""}
+    </div>
+    <p>${esc(CLIENT.intro)}</p>
+    ${bannerHero ? heroBookButton : ""}
+    ${CLIENT.benefits?.length ? `<ul class="benefits">${CLIENT.benefits.map(b => `<li>${esc(b)}</li>`).join("")}</ul>` : ""}
+    <div class="stats">${CLIENT.stats.map(s => `<div><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join("")}</div>
+    ${bannerHero ? "" : heroBookButton}
+    ${alignedHero || bannerHero ? "</div>" : ""}
+  </section>
+
+  ${directionsSection}
+
+  ${CLIENT.masters?.length ? `<section id="masters"${CLIENT.hideMasters ? " hidden" : ""}>
+    <div class="h2"><h2>Мастера</h2>${!CLIENT.mastersTextOnly && CLIENT.masters.length > 1 ? `<span class="swipe">листайте →</span>` : ""}${manyMasters ? `<div class="arrows desk"><button type="button" data-scroll="-1" aria-label="Назад" disabled>←</button><button type="button" data-scroll="1" aria-label="Вперёд">→</button></div>` : ""}</div>
+    ${CLIENT.teamPhoto && !CLIENT.mastersTextOnly ? `<div class="team-pic">${photo(CLIENT.teamPhoto, "Команда " + CLIENT.studio)}</div>` : ""}
+    <div class="masters${CLIENT.mastersTextOnly ? " names-only" : ""}${bookingCards ? " booking-cards" : ""}${manyMasters ? " many" : ""}">${CLIENT.masters.map((m, index) => `<article class="master">
+      ${!CLIENT.mastersTextOnly ? `<div class="pic">${esc(m.name.split(" ").map(w => w[0]).join("").slice(0, 2))}${photo(m.photo, m.name)}</div>` : ""}
+      <div><b>${esc(m.name)}</b><div class="role">${esc(m.role)}</div></div>
+      ${m.text ? `<p>${esc(m.text)}</p>` : ""}
+      ${bookingCards && m.direction ? `<button class="btn wide" type="button" data-open="master" data-master="${index}">Записаться</button>` : ""}
+    </article>`).join("")}</div>
+  </section>` : ""}
+
+  <section>
+    <div class="h2"><h2>Как проходит</h2></div>
+    <div class="steps" id="service-steps">${stepsContent()}</div>
+  </section>
+
+  <section>
+    <div class="cert" id="certificate-card">${certificateContent()}</div>
+  </section>
+
+  <section id="reviews">
+    <div class="h2"><h2>Отзывы</h2><span class="swipe">листайте →</span></div>
+    <div class="reviews">
+      ${CLIENT.rating ? `<article class="review score">
+        <b>${esc(CLIENT.rating.value)}</b>
+        <div class="stars" aria-label="Рейтинг ${esc(CLIENT.rating.value)}">★★★★★</div>
+        <small>${esc(CLIENT.rating.count)} · ${esc(CLIENT.rating.source)}</small>
+      </article>` : ""}
+      ${CLIENT.reviews.map(r => `<article class="review">
+        <div class="stars" aria-label="5 из 5">★★★★★</div>
+        <p>${esc(r.text)}</p>
+        <small>${esc(r.name)} · ${esc(r.work)} · ${esc(r.source)}</small>
+      </article>`).join("")}
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="h2"><h2>Вопросы</h2></div>
+    <div>${CLIENT.faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p>${f.painRows?.length ? renderPainTable(f.painRows) : ""}</details>`).join("")}</div>
+  </section>
+
+  <section id="contacts">
+    <div class="h2"><h2>Контакты</h2></div>
+    <div class="contact">
+      <div class="row"><small>Адрес</small><b>${esc(CLIENT.city)}, ${esc(CLIENT.address)}</b></div>
+      <div class="row"><small>Время</small><b>${esc(CLIENT.hours)}</b></div>
+      ${CLIENT.phone ? `<div class="row"><small>Телефон</small><b>${esc(CLIENT.phone)}</b></div>` : ""}
+      <div class="links">
+        <a class="btn ghost" href="${esc(CLIENT.mapUrl)}" target="_blank" rel="noopener noreferrer">Маршрут</a>
+        ${contacts.map(c => `<a class="btn ghost" href="${esc(c.href)}"${ext(c)}>${c.label}</a>`).join("")}
+      </div>
+    </div>
+  </section>
+
+  <button class="btn ghost wide" id="install" hidden>Установить приложение на телефон</button>
+
+  <footer>
+    <span>${esc(CLIENT.studio)} · ${esc(CLIENT.city)}</span>
+    ${CLIENT.policyUrl ? `<a href="${esc(CLIENT.policyUrl)}" target="_blank" rel="noopener">Политика обработки персональных данных</a>` : ""}
+  </footer>
+</div>
+
+<nav class="nav" aria-label="Разделы">
+  <div class="nav-in${piercing ? " has-piercing" : ""}${hasTraining ? " has-training" : ""}">
+    <a href="#home">${icon("home")}Главная</a>
+    ${serviceTabs ? `<a href="#piercing">${icon("piercing")}Пирсинг</a><a href="#tattoo">${icon("grid")}Тату</a>`
+      : `<a href="#works">${icon("grid")}Работы</a>${piercing ? `<a href="#piercing">${icon("piercing")}Пирсинг</a>` : ""}`}
+    ${hasTraining ? `<a href="#training">${icon("training")}Обучение</a>` : `<a href="#contacts">${icon("pin")}Контакты</a>`}
+    <button class="btn" data-open="book">Запись</button>
+  </div>
+</nav>
+<div id="layer"></div>`;
+renderGrid();
+if (serviceTabs) bindServiceTabs();
+if (hasTraining) bindTrainingTabs();
+if (piercing) {
+  renderMergedJewelry();
+  if (piercing.catalogFile && /^https?:$/.test(location.protocol)) {
+    fetch(piercing.catalogFile, { cache: "no-cache" })
+      .then(response => response.ok ? response.json() : null)
+      .then(items => {
+        if (!Array.isArray(items) || !items.length || JSON.stringify(items) === JSON.stringify(baseJewelry)) return;
+        baseJewelry = items;
+        renderMergedJewelry();
+      })
+      .catch(() => {});
+  }
+}
+if (CLIENT.supabaseContent) document.addEventListener("DOMContentLoaded", async () => {
+  try {
+    const client = await getSupabaseClient();
+    if (!client) return;
+    const rows = (await loadContentItems(client)).filter(row => row.title?.trim() && publicMediaUrl(row.image_url));
+    if (piercing) {
+      remoteJewelry = rows.filter(row => row.section === "jewelry");
+      if (remoteJewelry.length) renderMergedJewelry();
+    }
+    const workRows = rows.filter(row => row.section === "tattoo" || row.section === "piercing");
+    portfolio = mergeContentItems(CLIENT.portfolio, workRows, row => ({
+      style: serviceLabels[row.section] || (row.section === "piercing" ? "Пирсинг" : "Тату"),
+      title: row.title, glyph: "star", src: row.image_url, direction: row.section
+    })).map((work, i) => ({ ...work, i }));
+    renderGrid();
+  } catch (error) {
+    console.warn("Сохранён локальный каталог Ve4Nost.", error.message);
+  }
+}, { once: true });
+desktop.addEventListener("change", () => { limit = page(); renderGrid(); });
+
+// the hero is the first thing seen: load it right away, and lift the splash once it and the fonts are ready (2.5 s at most)
+const heroImg = document.querySelector(".hero-art img");
+document.querySelectorAll(".hero-art img").forEach(img => { img.loading = "eager"; img.fetchPriority = "high"; });
+const splashEl = document.getElementById("splash");
+if (splashEl) {
+  const heroReady = !heroImg || heroImg.complete ? Promise.resolve()
+    : new Promise(r => { heroImg.addEventListener("load", r); heroImg.addEventListener("error", r); });
+  Promise.race([Promise.all([heroReady, document.fonts?.ready]), new Promise(r => setTimeout(r, 2500))]).then(() => {
+    splashEl.classList.add("out");
+    setTimeout(() => splashEl.remove(), 450);
+  });
+}
+
+const layer = document.getElementById("layer");
+
+function open(html) {
+  layer.innerHTML = html;
+  document.body.classList.add("locked");
+}
+function close() {
+  layer.innerHTML = "";
+  document.body.classList.remove("locked");
+}
+function sheet(title, sub, body) {
+  open(`<div class="overlay" data-close><div class="sheet" role="dialog" aria-modal="true" aria-label="${esc(title)}">
+    <div class="sheet-head"><div><h3>${esc(title)}</h3>${sub ? `<p>${esc(sub)}</p>` : ""}</div><button class="x" data-close aria-label="Закрыть">×</button></div>${body}</div></div>`);
+}
+
+/* ---------- общие поля формы ---------- */
+const messengers = () => contacts.length ? `
+  <div class="messengers">${contacts.map(c => `<a href="${esc(c.href)}"${ext(c)}>${icon(c.key)}${c.label}</a>`).join("")}</div>
+  <div class="or">или оставьте заявку</div>` : "";
+const contactFields = `
+  <div class="field"><label class="lbl" for="fName">Имя</label><input id="fName" required placeholder="Как к вам обращаться" autocomplete="given-name"></div>
+  <div class="field"><label class="lbl" for="fPhone">Телефон</label><input id="fPhone" required type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel"><span class="err" id="phoneErr" hidden>Проверьте номер: нужно 10 цифр после +7</span></div>
+  <input class="hp" id="fWebsite" tabindex="-1" autocomplete="off" aria-hidden="true">`;
+const consent = `
+  <label class="consent"><input type="checkbox" id="fConsent" required><span>Даю согласие на обработку персональных данных${CLIENT.policyUrl ? ` и подтверждаю ознакомление с <a href="${esc(CLIENT.policyUrl)}" target="_blank" rel="noopener">политикой</a>` : ""}</span></label>`;
+
+function maskPhone(input) {
+  input.addEventListener("input", () => {
+    let d = input.value.replace(/\D/g, "");
+    if (d.startsWith("8")) d = "7" + d.slice(1);
+    if (!d.startsWith("7")) d = "7" + d;
+    d = d.slice(0, 11);
+    const p = d.slice(1);
+    let out = "+7";
+    if (p.length) out += " (" + p.slice(0, 3);
+    if (p.length >= 3) out += ") " + p.slice(3, 6);
+    if (p.length >= 6) out += "-" + p.slice(6, 8);
+    if (p.length >= 8) out += "-" + p.slice(8, 10);
+    input.value = out;
+    input.removeAttribute("aria-invalid");
+    document.getElementById("phoneErr").hidden = true;
+  });
+}
+function phoneOk() {
+  const input = document.getElementById("fPhone");
+  const ok = input.value.replace(/\D/g, "").length === 11;
+  input.setAttribute("aria-invalid", !ok);
+  document.getElementById("phoneErr").hidden = ok;
+  if (!ok) input.focus();
+  return ok;
+}
+
+/* ---------- календарь ---------- */
+const MONTHS = ["январь", "февраль", "март", "апрель", "май", "июнь", "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь"];
+const today = new Date(); today.setHours(0, 0, 0, 0);
+const cal = { y: today.getFullYear(), m: today.getMonth(), date: null, time: "" };
+
+function renderCal() {
+  const first = new Date(cal.y, cal.m, 1);
+  const lead = (first.getDay() + 6) % 7;
+  const days = new Date(cal.y, cal.m + 1, 0).getDate();
+  const atStart = cal.y === today.getFullYear() && cal.m === today.getMonth();
+  const cells = [];
+  for (let i = 0; i < lead; i++) cells.push("<i></i>");
+  for (let d = 1; d <= days; d++) {
+    const dt = new Date(cal.y, cal.m, d);
+    const off = dt < today || CLIENT.daysOff.includes(dt.getDay());
+    const sel = cal.date && dt.getTime() === cal.date.getTime();
+    cells.push(`<button type="button" class="day${dt.getTime() === today.getTime() ? " today" : ""}" data-day="${d}" ${off ? "disabled" : ""} aria-pressed="${!!sel}">${d}</button>`);
+  }
+  document.getElementById("cal").innerHTML = `
+    <div class="cal-head">
+      <button type="button" data-month="-1" aria-label="Предыдущий месяц" ${atStart ? "disabled" : ""}>${icon("prev")}</button>
+      <b>${MONTHS[cal.m]} ${cal.y}</b>
+      <button type="button" data-month="1" aria-label="Следующий месяц">${icon("next")}</button>
+    </div>
+    <div class="cal-grid">${["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"].map(w => `<span>${w}</span>`).join("")}${cells.join("")}</div>
+    ${cal.date ? `<div class="field"><span class="lbl">Время · ${cal.date.toLocaleDateString("ru-RU", { day: "numeric", month: "long", weekday: "short" })}</span>
+      <div class="slots">${CLIENT.slots.map(s => `<button type="button" class="chip" data-time="${s}" aria-pressed="${s === cal.time}">${s}</button>`).join("")}</div></div>`
+      : `<span class="note">Выберите удобный день — администратор подтвердит время.</span>`}`;
+}
+
+function openJewelry(index) {
+  const item = jewelry[index];
+  if (!item) return;
+  sheet(item.title, item.price || "Цену уточнит администратор", `
+    <img class="jewelry-detail" src="${esc(item.photos[0])}" alt="${esc(item.title)}">
+    ${item.photos.length > 1 ? `<div class="opts" role="group" aria-label="Фотографии украшения">${item.photos.map((src, i) => `<button type="button" class="chip" data-jewelry-photo="${esc(src)}" aria-pressed="${i === 0}">Фото ${i + 1}</button>`).join("")}</div>` : ""}
+    ${item.description ? `<div class="jewelry-description"><h4>Описание</h4><p class="jewelry-desc">${esc(item.description)}</p></div>` : ""}
+    <button class="btn wide" data-select-jewelry>Записаться с этим украшением</button>
+    ${item.vkUrl ? `<a class="jewelry-source" href="${esc(item.vkUrl)}" target="_blank" rel="noopener">Карточка товара в VK</a>` : ""}`);
+  layer.querySelector("[data-select-jewelry]").addEventListener("click", () => bookForm({ direction: "piercing", item }));
+  layer.querySelector(".x").focus();
+}
+
+/* ---------- запись ---------- */
+const bookingCopy = {
+  tattoo: {
+    service: "Татуировка",
+    title: "Запись на тату",
+    estimateTitle: "Расчёт стоимости татуировки",
+    serviceHint: "Например, перекрытие татуировки",
+    commentHint: "Например, ветка на предплечье, около 8 см"
+  },
+  piercing: {
+    service: "Пирсинг",
+    title: "Запись на пирсинг",
+    estimateTitle: "Расчёт стоимости пирсинга",
+    serviceHint: "Например, прокол мочки",
+    commentHint: "Какой прокол или украшение вас интересует?"
+  },
+  training: {
+    title: "Запись на обучение",
+    serviceLabel: "Программа обучения",
+    serviceHint: "Название курса",
+    commentHint: "Расскажите, какой у вас опыт и когда удобно начать"
+  },
+  certificate: {
+    title: "Оформление сертификата",
+    serviceLabel: "Сертификат и номинал",
+    serviceHint: "Например, сертификат на тату — 5 000 ₽",
+    commentHint: "Пожелания к оформлению или получению"
+  }
+};
+
+function bookForm({ direction = serviceTabs ? activeService : "", estimate = false, item, master, course, certificate, comment = "" } = {}) {
+  cal.date = null; cal.time = "";
+  const isEstimate = () => estimate && direction !== "training" && direction !== "certificate";
+  const title = () => isEstimate() ? bookingCopy[direction]?.estimateTitle || "Расчёт стоимости"
+    : bookingCopy[direction]?.title || CLIENT.bookTitle || "Запись на консультацию";
+  const serviceLabel = () => bookingCopy[direction]?.serviceLabel || (direction === "piercing" ? "Услуга или украшение" : "Услуга");
+  const commentLabel = () => isEstimate() && direction === "tattoo" ? "Идея, место на теле и примерный размер" : "Комментарий";
+  const commentHint = () => bookingCopy[direction]?.commentHint || CLIENT.commentHint || "Идея, место на теле, примерный размер";
+  const hasDate = () => !estimate && direction !== "training" && direction !== "certificate";
+  const note = () => isEstimate() ? "Студия свяжется с вами и уточнит стоимость."
+    : !hasDate() ? "Администратор свяжется с вами и уточнит детали."
+    : direction ? "Администратор подтвердит время и уточнит детали." : CLIENT.bookNote || "Консультация и расчёт стоимости бесплатно.";
+  const submitLabel = () => isEstimate() ? "Отправить на расчёт" : direction === "certificate" ? "Заказать сертификат" : "Записаться";
+  const commentId = estimate ? "fIdea" : "fComment";
+  const selectedMaster = () => master && master.direction === direction;
+
+  sheet(title(), note(), `
+    ${estimate ? "" : messengers()}
+    <form id="leadForm" novalidate>
+      ${serviceTabs ? `
+        <div class="field">
+          <label class="lbl" for="fDirection">Направление</label>
+          <select id="fDirection">${Object.entries(bookingLabels).map(([value, label]) => `<option value="${value}"${value === direction ? " selected" : ""}>${label}</option>`).join("")}</select>
+        </div>
+        <div class="field">
+          <label class="lbl" id="fServiceLabel" for="fService"><span>${serviceLabel()}</span> <i>· необязательно</i></label>
+          <input id="fService" value="${esc(item?.title || course?.title || certificate || "")}" placeholder="${esc(bookingCopy[direction]?.serviceHint || "")}">
+          ${item?.price ? `<span class="jewelry-price booking-jewelry-price" id="fJewelryPrice">${esc(item.price)}</span>` : ""}
+        </div>`
+      : item ? `<div class="jewelry-choice"><span class="lbl">Выбранное украшение</span><b>${esc(item.title)}</b>${item.price ? `<span class="jewelry-price">${esc(item.price)}</span>` : ""}</div>` : ""}
+      ${master ? `<div class="booking-master" id="fMaster"${selectedMaster() ? "" : " hidden"}><span class="lbl">Мастер</span><b>${esc(master.name)}</b></div>` : ""}
+      ${bookingLabels.certificate ? `<div class="field" id="fCertificateFormat"${direction === "certificate" ? "" : " hidden"}><span class="lbl">Формат</span>${opts("format", ["Электронный", "Бумажный"])}</div>` : ""}
+      ${contactFields}
+      ${estimate ? "" : `<div class="field" id="fBookingDate"${hasDate() ? "" : " hidden"}><span class="lbl">Дата и время <i>· необязательно</i></span><div class="cal" id="cal"></div></div>`}
+      <div class="field"><label class="lbl" id="fCommentLabel" for="${commentId}"><span>${commentLabel()}</span> <i>· необязательно</i></label><textarea id="${commentId}" placeholder="${esc(commentHint())}">${esc(comment)}</textarea></div>
+      ${consent}
+      <button class="btn wide" type="submit">${submitLabel()}</button>
+    </form>`);
+  if (!estimate) renderCal();
+
+  const select = document.getElementById("fDirection");
+  const serviceInput = document.getElementById("fService");
+  const commentInput = document.getElementById(commentId);
+  const selectedJewelry = () => direction === "piercing" && item && (!serviceInput || serviceInput.value.trim() === item.title.trim()) ? item : null;
+  if (select) {
+    const drafts = new Map();
+    const dialog = layer.querySelector(".sheet");
+    const itemPrice = document.getElementById("fJewelryPrice");
+    const masterField = document.getElementById("fMaster");
+    const dateField = document.getElementById("fBookingDate");
+    const certificateFormat = document.getElementById("fCertificateFormat");
+    const updatePrice = () => { if (itemPrice) itemPrice.hidden = !selectedJewelry(); };
+    select.addEventListener("change", () => {
+      drafts.set(direction, { service: serviceInput.value, comment: commentInput.value });
+      direction = select.value;
+      const draft = drafts.get(direction);
+      serviceInput.value = draft?.service || "";
+      commentInput.value = draft?.comment || "";
+      serviceInput.placeholder = bookingCopy[direction].serviceHint;
+      commentInput.placeholder = commentHint();
+      dialog.querySelector("#fServiceLabel span").textContent = serviceLabel();
+      dialog.querySelector("#fCommentLabel span").textContent = commentLabel();
+      dialog.querySelector(".sheet-head h3").textContent = title();
+      dialog.querySelector(".sheet-head p").textContent = note();
+      dialog.setAttribute("aria-label", title());
+      dialog.querySelector("[type=submit]").textContent = submitLabel();
+      if (masterField) masterField.hidden = !selectedMaster();
+      if (dateField) dateField.hidden = !hasDate();
+      if (certificateFormat) certificateFormat.hidden = direction !== "certificate";
+      updatePrice();
+    });
+    serviceInput.addEventListener("input", updatePrice);
+  }
+
+  bindLead(() => direction === "certificate" ? "certificate" : "booking", () => {
+    const v = id => document.getElementById(id).value.trim();
+    const chosen = selectedJewelry();
+    const service = chosen ? bookingCopy[direction].service : serviceInput?.value.trim() ||
+      (direction === "certificate" ? certificate : bookingCopy[direction]?.service);
+    return {
+      ...(serviceTabs ? { "Направление": bookingLabels[direction] } : {}),
+      ...(selectedMaster() ? { "Мастер": master.name } : {}),
+      ...(direction === "training" ? { "Курс": service || "" }
+        : direction === "certificate" ? { "Сертификат": service || "", "Формат": picked("format") }
+        : service ? { "Услуга": service } : {}),
+      ...(chosen ? { "Украшение": chosen.title, "Артикул": chosen.vkUrl?.match(/-(\d+)$/)?.[1] || "" } : {}),
+      "Имя": v("fName"),
+      "Телефон": v("fPhone"),
+      ...(isEstimate() ? { "Запрос": "Расчёт стоимости", "Описание": commentInput.value.trim() }
+        : { "Дата": hasDate() && cal.date ? cal.date.toLocaleDateString("ru-RU", { day: "numeric", month: "long" }) + (cal.time ? `, ${cal.time}` : "") : "",
+          "Комментарий": commentInput.value.trim() })
+    };
+  }, () => isEstimate() ? "Администратор свяжется с вами и уточнит стоимость."
+    : !hasDate() ? "Администратор свяжется с вами и уточнит детали." : undefined);
+  if (direction || estimate) layer.querySelector(".x").focus();
+}
+
+/* ---------- сертификат ---------- */
+function certForm() {
+  if (CLIENT.certificatesBySection && bookingLabels.certificate) {
+    bookForm({ direction: "certificate", certificate: `Сертификат на ${certificateDetails().subject} — ${rub(certAmount)}` });
+    return;
+  }
+  sheet("Подарочный сертификат", "Действует 6 месяцев на любую работу студии. Администратор перезвонит, примет оплату и пришлёт сертификат.", `
+    <form id="leadForm" novalidate>
+      <div class="field"><span class="lbl">Сумма</span>${opts("amount", CLIENT.certificates.map(rub), CLIENT.certificates.indexOf(certAmount))}</div>
+      <div class="field"><span class="lbl">Формат</span>${opts("format", ["Электронный", "Бумажный"])}</div>
+      ${contactFields}
+      ${consent}
+      <button class="btn wide" type="submit">Заказать сертификат</button>
+    </form>`);
+  bindLead("certificate", () => {
+    const v = id => document.getElementById(id).value.trim();
+    return { "Сертификат": `${picked("amount")}, ${picked("format").toLowerCase()}`, "Имя": v("fName"), "Телефон": v("fPhone") };
+  });
+}
+
+/* ---------- отправка заявки ---------- */
+function bindLead(type, collect, confirmation) {
+  maskPhone(document.getElementById("fPhone"));
+  document.getElementById("leadForm").addEventListener("submit", async e => {
+    e.preventDefault();
+    const name = document.getElementById("fName");
+    if (!name.value.trim()) { name.setAttribute("aria-invalid", "true"); name.focus(); return; }
+    name.removeAttribute("aria-invalid");
+    if (!phoneOk()) return;
+    const box = document.getElementById("fConsent");
+    if (!box.checked) { box.focus(); box.closest(".consent").style.color = "#e5484d"; return; }
+    const data = collect();
+    const requestType = typeof type === "function" ? type() : type;
+    const successMessage = typeof confirmation === "function" ? confirmation() : confirmation;
+    const btn = e.submitter || e.target.querySelector("[type=submit]");
+    btn.disabled = true; btn.textContent = "Отправляем…";
+    let demo = (piercing && location.protocol === "file:") || !(CLIENT.leadFunction || CLIENT.leadEndpoint);
+    let sent = demo;
+    if (!demo) {
+      try {
+        const headers = { "Content-Type": "application/json" };
+        let endpoint = CLIENT.leadEndpoint;
+        if (CLIENT.leadFunction) {
+          endpoint = new URL(`/functions/v1/${CLIENT.leadFunction}`, SUPABASE_URL.trim());
+          headers.apikey = SUPABASE_ANON_KEY.trim();
+          if (!headers.apikey) throw new Error("Публичный ключ Supabase не указан.");
+        }
+        const r = await fetch(endpoint, { method: "POST", headers,
+          ...(CLIENT.leadFunction ? { signal: AbortSignal.timeout(15000) } : {}),
+          body: JSON.stringify({ type: requestType, studio: CLIENT.studio, website: document.getElementById("fWebsite").value, ...data }) });
+        const answer = await r.json().catch(() => null);
+        sent = r.ok && answer?.ok === true;
+        demo = answer?.demo === true;
+      } catch { sent = false; }
+    }
+    sent ? done(data, demo, successMessage) : failed(btn);
+  });
+}
+function done(data, demo, confirmation = "Администратор свяжется с вами в рабочее время и подтвердит запись.") {
+  sheet("Заявка", "", `
+    <div class="done">
+      <div class="tick">${icon("check")}</div>
+      <h3>Заявка отправлена</h3>
+      <p>${esc(confirmation)}</p>
+    </div>
+    <div class="summary">${Object.entries(data).filter(([, v]) => v).map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div>
+    ${!demo ? "" : `<div class="demo">Демо-версия: заявка никуда не ушла. В рабочей версии она сразу придёт студии в Telegram.</div>`}
+    <button class="btn ghost wide" data-close>Готово</button>`);
+}
+function failed(btn) {
+  btn.disabled = false; btn.textContent = "Попробовать ещё раз";
+  const msg = document.createElement("p");
+  msg.className = "err";
+  msg.textContent = "Не получилось отправить. Проверьте интернет или напишите нам в мессенджер выше.";
+  btn.after(msg);
+}
+
+/* ---------- просмотр фото ---------- */
+let vList = [], vI = 0;
+// the viewer is built once; paging only swaps the picture, so nothing blinks
+function openViewer(index) {
+  vList = shown();
+  vI = Math.max(0, vList.findIndex(p => p.i === index));
+  const many = vList.length > 1;
+  open(`<div class="viewer" role="dialog" aria-modal="true" aria-label="Работы студии">
+    <div class="v-top">
+      <span class="v-count" id="vCount"></span>
+      <span class="v-title" id="vTitle"></span>
+      <button class="x" data-close aria-label="Закрыть">×</button>
+    </div>
+    <div class="v-stage" id="vStage">
+      <div class="v-frame" id="vFrame"></div>
+      ${many ? `<button class="v-nav prev" data-step="-1" aria-label="Предыдущая">${icon("prev")}</button>
+      <button class="v-nav next" data-step="1" aria-label="Следующая">${icon("next")}</button>` : ""}
+    </div>
+    <div class="v-bottom">
+      <button class="btn wide" data-open="similar">Хочу похожую</button>
+    </div>
+  </div>`);
+  const stage = document.getElementById("vStage");
+  let x0 = null;
+  stage.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+  stage.addEventListener("touchend", e => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    x0 = null;
+    if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1);
+  });
+  showSlide();
+}
+function showSlide() {
+  const p = vList[vI];
+  const frame = document.getElementById("vFrame");
+  document.getElementById("vCount").textContent = `${vI + 1} / ${vList.length}`;
+  document.getElementById("vTitle").textContent = p.title || p.style;
+  layer.querySelector('[data-open="similar"]').textContent = p.direction === "piercing" ? "Хочу похожий" : "Хочу похожую";
+  const placeholder = () => { frame.innerHTML = glyph(p.glyph || "star"); };
+  if (!p.src) return placeholder();
+  // keep the current picture until the next one has loaded, then swap
+  const img = new Image();
+  img.alt = p.title || p.style;
+  img.onerror = () => { if (vList[vI] === p) placeholder(); };
+  img.onload = () => { if (vList[vI] === p) frame.replaceChildren(img); };
+  img.src = p.src;
+  if (!frame.firstChild) frame.innerHTML = glyph(p.glyph || "star");
+  // warm up the neighbours so the next swipe is instant
+  for (const d of [1, -1]) { const n = vList[(vI + d + vList.length) % vList.length]; if (n?.src) new Image().src = n.src; }
+}
+function step(d) {
+  if (!document.getElementById("vStage") || vList.length < 2) return;
+  vI = (vI + d + vList.length) % vList.length;
+  showSlide();
+}
+
+/* ---------- клики ---------- */
+document.addEventListener("click", e => {
+  const t = e.target.closest("button, [data-close]");
+  if (!t) return;
+  if (t.hasAttribute("data-close") && (t === e.target || t.matches("button"))) return close();
+  if (t.dataset.scroll) {
+    const row = document.querySelector(".masters");
+    // по одной карточке: при листании «страницами» по 4 из 9 мастеров кто-то проскакивал мимо
+    return row.scrollBy({ left: Math.sign(+t.dataset.scroll) * (row.firstElementChild.offsetWidth + 16) });   // 16 — зазор между карточками
+  }
+  if (t.dataset.accent) {
+    root.dataset.accent = t.dataset.accent;
+    document.querySelectorAll(".sw").forEach(b => b.setAttribute("aria-pressed", b === t));
+  }
+  if (t.dataset.style) {
+    filter = t.dataset.style; limit = page();
+    document.querySelectorAll("[data-style]").forEach(b => b.setAttribute("aria-pressed", b.dataset.style === filter));
+    renderGrid();
+  }
+  if (t.id === "more") { limit += page(); renderGrid(); }
+  if (t.dataset.cert) {
+    certAmount = +t.dataset.cert;
+    document.querySelectorAll("[data-cert]").forEach(b => b.setAttribute("aria-pressed", b === t));
+  }
+  if (t.dataset.opt) document.querySelectorAll(`[data-opt="${t.dataset.opt}"]`).forEach(b => b.setAttribute("aria-pressed", b === t));
+  if (t.dataset.month) { cal.m += +t.dataset.month; if (cal.m < 0) { cal.m = 11; cal.y--; } if (cal.m > 11) { cal.m = 0; cal.y++; } renderCal(); }
+  if (t.dataset.day) { cal.date = new Date(cal.y, cal.m, +t.dataset.day); renderCal(); }
+  if (t.dataset.time) { cal.time = t.dataset.time; renderCal(); }
+  if (t.dataset.step) step(+t.dataset.step);
+  if (t.dataset.work) openViewer(+t.dataset.work);
+  if (t.dataset.jewelryCategory !== undefined) {
+    jewelryCategory = t.dataset.jewelryCategory;
+    jewelryLimit = jewelryPage;
+    document.querySelectorAll("[data-jewelry-category]").forEach(b => b.setAttribute("aria-pressed", b === t));
+    renderJewelry();
+  }
+  if (t.id === "jewelry-more") {
+    jewelryLimit += jewelryPage;
+    renderJewelry();
+  }
+  if (t.dataset.jewelry !== undefined) openJewelry(+t.dataset.jewelry);
+  if (t.dataset.jewelryPhoto) {
+    layer.querySelector(".jewelry-detail").src = t.dataset.jewelryPhoto;
+    layer.querySelectorAll("[data-jewelry-photo]").forEach(b => b.setAttribute("aria-pressed", b === t));
+  }
+  if (t.dataset.open === "piercing") bookForm({ direction: "piercing" });
+  if (t.dataset.open === "master") {
+    const master = CLIENT.masters?.[Number(t.dataset.master)];
+    if (master) bookForm({ direction: master.direction, master });
+  }
+  if (t.dataset.open === "course") {
+    const course = trainingPrograms[Number(t.dataset.course)];
+    if (course) bookForm({ direction: "training", course });
+  }
+  if (t.dataset.open === "book" || t.dataset.open === "estimate") {
+    bookForm({ direction: t.dataset.direction || t.closest(".service-panel")?.id, estimate: t.dataset.open === "estimate" });
+  }
+  if (t.dataset.open === "cert") certForm();
+  if (t.dataset.open === "similar") {
+    const work = vList[vI];
+    const comment = work.direction === "piercing" ? `Хочу похожий прокол, работа №${work.i + 1} из портфолио.`
+      : `Хочу похожую на работу №${work.i + 1} из портфолио.`;
+    bookForm({ direction: work.direction, comment });
+  }
+});
+/* ---------- установка на телефон ---------- */
+// works only on the hosted site (https + manifest); inside a preview it quietly does nothing
+const installBtn = document.getElementById("install");
+const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+let installPrompt = null;
+if (document.querySelector('link[rel="manifest"]')) navigator.serviceWorker?.register("sw.js").catch(() => {});
+if (document.querySelector('link[rel="manifest"]') && !launchedAsApp) {
+  window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installPrompt = e; installBtn.hidden = false; });
+  if (ios) installBtn.hidden = false;
+}
+// стрелки ленты мастеров гаснут на краях
+document.addEventListener("scroll", e => {
+  if (!e.target.matches?.(".masters.many")) return;
+  const row = e.target, [back, fwd] = document.querySelectorAll("[data-scroll]");
+  back.disabled = row.scrollLeft < 8;
+  fwd.disabled = row.scrollLeft + row.clientWidth > row.scrollWidth - 8;
+}, true);
+
+installBtn.addEventListener("click", async () => {
+  if (installPrompt) {
+    installPrompt.prompt();
+    await installPrompt.userChoice;
+    installPrompt = null;
+    installBtn.hidden = true;
+    return;
+  }
+  sheet("Установить приложение", "Иконка появится на экране телефона, как у обычного приложения.", `
+    <ol class="ios-steps">
+      <li>Нажмите <b>«Поделиться»</b> внизу экрана Safari (квадрат со стрелкой вверх)</li>
+      <li>Выберите <b>«На экран „Домой“»</b></li>
+      <li>Нажмите <b>«Добавить»</b></li>
+    </ol>
+    <button class="btn ghost wide" data-close>Понятно</button>`);
+});
+
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && !e.defaultPrevented &&
+      !(CSS.supports("selector(select:open)") && layer.querySelector("select:open"))) close();
+  if (e.key === "ArrowRight") step(1);
+  if (e.key === "ArrowLeft") step(-1);
+});
+</script>

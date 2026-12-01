@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#060b0d">
+  <title>Управление витриной — Ve4Nost</title>
+  <link rel="icon" type="image/png" sizes="192x192" href="./favicon.png">
+  <style>
+    :root { color-scheme: dark; --bg:#060b0d; --surface:#10191c; --surface-2:#152226; --line:#283d42; --text:#eef6f6; --muted:#a7babb; --accent:#2cc5c3; --ink:#061413; }
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      min-width: 0;
+      min-height: 100vh;
+      background: radial-gradient(ellipse at top left,#10353b,transparent 62%),var(--bg);
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      color: var(--text);
+      font: 16px/1.5 system-ui,sans-serif;
+    }
+    main { width: min(100%, 850px); margin: 0 auto; padding: 24px max(14px, env(safe-area-inset-left)) max(28px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-right)); display: grid; gap: 20px; }
+    header, .heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    header a { color: var(--muted); text-decoration: none; }
+    header a:hover { color: var(--accent); }
+    h1,h2,p { margin: 0; overflow-wrap: anywhere; }
+    h1 { font-size: clamp(24px, 6vw, 36px); line-height: 1.15; }
+    h2 { font-size: 18px; }
+    .panel { padding: 16px; background: var(--surface); border: 1px solid var(--line); }
+    .panel, form, .workspace, #jewelry-fields { display: grid; gap: 14px; min-width: 0; }
+    #login { max-width: 460px; }
+    .tabs { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 5px; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    button { min-height: 44px; padding: 9px 12px; cursor: pointer; background: var(--surface); border: 1px solid var(--line); }
+    button:hover:not(:disabled) { border-color: var(--accent); }
+    .primary, [role=tab][aria-selected=true] { background: var(--accent); color: var(--ink); border-color: var(--accent); font-weight: 700; }
+    [role=tab] { font-size: clamp(11px, 3vw, 14px); padding-inline: 4px; }
+    button:disabled { opacity: .6; cursor: wait; }
+    label { display: grid; gap: 6px; color: var(--muted); font-size: 13px; }
+    input, select, textarea { width: 100%; min-width: 0; min-height: 46px; padding: 9px 10px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font-size: 16px; }
+    select { border-radius: 0; }
+    select:enabled { cursor: pointer; }
+    select:required:invalid { color: var(--muted); }
+    select:enabled:hover { border-color: color-mix(in srgb, var(--muted) 50%, var(--line)); }
+    @supports (appearance: base-select) and selector(::picker(select)) {
+      select, select::picker(select) { appearance: base-select; }
+      select { align-items: center; gap: 12px; }
+      select:enabled:open { border-color: var(--accent); }
+      select::picker-icon { color: var(--accent); }
+      select:open::picker-icon { transform: rotate(180deg); }
+      select::picker(select) {
+        box-sizing: border-box; inline-size: anchor-size(width); max-block-size: min(55vh, 320px);
+        margin-block-start: 5px; padding: 5px; overflow: auto;
+        background: var(--surface-2); color: var(--text); border: 1px solid var(--line);
+        border-radius: 6px; box-shadow: 0 14px 30px #0008;
+      }
+      select option {
+        min-block-size: 44px; padding: 10px 12px; align-items: center; gap: 12px;
+        border-radius: 3px; cursor: pointer; overflow-wrap: anywhere;
+      }
+      select option:disabled { color: var(--muted); cursor: default; }
+      select option:enabled:hover { background: var(--surface); }
+      select option:enabled:checked {
+        background: color-mix(in srgb, var(--accent) 15%, var(--surface)); color: var(--accent); font-weight: 700;
+      }
+      select option:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+      select option::checkmark { order: 1; margin-inline-start: auto; color: var(--accent); }
+      select option:disabled::checkmark { visibility: hidden; }
+    }
+    textarea { min-height: 88px; resize: vertical; }
+    input::file-selector-button { border: 0; margin-inline-end: 8px; padding: 5px 7px; background: var(--line); color: var(--text); font: inherit; font-size: 13px; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    #status { min-height: 1.5em; color: var(--muted); }
+    #status[data-error] { color: #ffb0aa; }
+    .items { display: grid; padding: 0; margin: 0; list-style: none; }
+    .entry { display: grid; grid-template-columns: 52px minmax(0,1fr) auto; align-items: center; gap: 8px; padding-block: 9px; border-bottom: 1px solid var(--line); }
+    .entry img, .entry-placeholder { width: 52px; aspect-ratio: 1; object-fit: cover; background: var(--bg); }
+    .entry-info { overflow-wrap: anywhere; }
+    .entry-info small, .muted { display: block; color: var(--muted); font-size: 13px; }
+    .entry-actions { display: grid; gap: 5px; }
+    .entry button { padding-inline: 7px; font-size: 12px; max-width: 120px; }
+    .entry .remove-item { color: #ffb0aa; }
+    @media(min-width: 760px) {
+      #editor { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.15fr); gap: 14px; align-items: start; }
+      .entry { gap: 12px; }
+      .entry-actions { display: flex; }
+    }
+  </style>
+  <script defer src="supabase-config.js"></script>
+  <script defer src="supabase-client.js"></script>
+  <script defer src="admin.js"></script>
+</head>
+<body>
+  <main>
+    <header><a href="./index.html">← На сайт Ve4Nost</a><button id="sign-out" type="button" hidden>Выйти</button></header>
+    <h1>Управление витриной</h1>
+    <p id="status" role="status" aria-live="polite"></p>
+    <form class="panel" id="login" hidden>
+      <h2>Вход</h2>
+      <label>Email<input name="email" type="email" autocomplete="username" required></label>
+      <label>Пароль<input name="password" type="password" autocomplete="current-password" required></label>
+      <button class="primary" type="submit">Войти</button>
+    </form>
+    <section class="workspace" id="workspace" hidden>
+      <div class="tabs" role="tablist" aria-label="Разделы витрины">
+        <button type="button" role="tab" id="admin-tab-jewelry" aria-controls="editor" data-section="jewelry" aria-selected="true">Украшения</button>
+        <button type="button" role="tab" id="admin-tab-tattoo" aria-controls="editor" data-section="tattoo" aria-selected="false" tabindex="-1">Работы Тату</button>
+        <button type="button" role="tab" id="admin-tab-piercing" aria-controls="editor" data-section="piercing" aria-selected="false" tabindex="-1">Работы Пирсинг</button>
+      </div>
+      <div id="editor" role="tabpanel" aria-labelledby="admin-tab-jewelry">
+        <form class="panel" id="upload">
+          <h2 id="upload-title">Новая карточка</h2>
+          <label>Фото<input name="photo" type="file" accept="image/*" aria-describedby="photo-note" required></label>
+          <p class="muted" id="photo-note">JPEG, PNG, WebP, AVIF или GIF.</p>
+          <label>Название<input name="title" maxlength="160" required></label>
+          <div id="jewelry-fields">
+            <label>Категория
+              <select name="category" required>
+                <option value="" selected disabled>Выберите категорию</option>
+                <option value="other" data-other-category>+ Другая категория...</option>
+              </select>
+            </label>
+            <label hidden>Новая категория<input name="newCategory" maxlength="80" required disabled></label>
+            <label>Цена, ₽<input name="price" type="number" inputmode="decimal" min="0" max="99999999.99" step=".01" required></label>
+            <label>Описание<textarea name="description" placeholder="Материал, толщина, диаметр, особенности"></textarea></label>
+          </div>
+          <label>Куда добавить
+            <select name="position" required>
+              <option value="start" selected>В начало списка</option>
+              <option value="end">В конец списка</option>
+            </select>
+          </label>
+          <button class="primary" id="upload-submit" type="submit">Добавить</button>
+          <button id="cancel-edit" type="button" hidden>Отмена</button>
+        </form>
+        <section class="panel" aria-labelledby="items-heading">
+          <div class="heading"><h2 id="items-heading">Добавленные карточки</h2><button id="refresh" type="button">Обновить</button></div>
+          <p class="muted" id="items-empty">Загрузка…</p>
+          <ul class="items" id="items"></ul>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

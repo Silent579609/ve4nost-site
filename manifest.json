@@ -1,0 +1,29 @@
+{
+  "name": "Ve4Nost",
+  "short_name": "Ve4Nost",
+  "description": "Тату и пирсинг • Екатеринбург",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#003331",
+  "theme_color": "#060b0d",
+  "icons": [
+    {
+      "src": "favicon.png?v=mx3d5sw8",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png?v=mx3d5sw8",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable.png?v=mx3d5sw8",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
